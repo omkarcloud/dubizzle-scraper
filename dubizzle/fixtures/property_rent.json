@@ -1,0 +1,583 @@
+{
+ "absolute_url": {
+  "ar": "https://dubai.dubizzle.com/ar/property-for-rent/residential/apartmentflat/2026/11/17/furnished-vacant-burj-khalifa-and-zabee-2-605098/",
+  "en": "https://dubai.dubizzle.com/property-for-rent/residential/apartmentflat/2026/11/17/furnished-vacant-burj-khalifa-and-zabee-2-605098/"
+ },
+ "ad_ops": {
+  "ad_unit": "property-for-rent residential apartmentflat",
+  "agency": "Lorana Properties",
+  "agent_id": 300393,
+  "bedrooms": 2,
+  "beds": 2,
+  "developer": null,
+  "emirate": "dubai",
+  "image_url": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/fa112b5699e14fc7886a84b6a5b5ef24-.jpg?impolicy=dpv",
+  "lang": "en",
+  "language": "en",
+  "lister_id": null,
+  "loc": "UAE,Dubai,DIFC,Burj Daman",
+  "page_type": "dpv",
+  "place_id": "3,199,59,73032",
+  "price_aed": 220000.0,
+  "price_band_aed": "210K-240K",
+  "site": "dubai",
+  "site_cat_1": "property-for-rent",
+  "site_cat_2": "residential",
+  "site_cat_3": "apartmentflat"
+ },
+ "agency": {
+  "address": {
+   "ar": "دبي",
+   "en": "Dubai"
+  },
+  "adm_licence_no": "",
+  "dbz_id": 300393,
+  "ded_licence_no": "1574119",
+  "email": "Abhishek.chauhan5264@gmail.com",
+  "exclude_prypco": false,
+  "is_short_term_migrated_to_profolio": null,
+  "logo": "https://dbz-images.dubizzle.com/profiles/property_agency/2026/03/17/2a693e0eeba0421db3a94e4a8a777482-.jpg?impolicy=agency",
+  "name": "Lorana Properties",
+  "rera_registration_no": "57500",
+  "short_term_licence_no": "",
+  "slug": "lorana-properties-300393"
+ },
+ "agent_name": "Mohammed Shafraz Habeeb Mohammed",
+ "agent_profile": {
+  "agency": "b3ec26b5-8d73-4b7a-89eb-4768dda2d2c8",
+  "agency_dbz_id": 300393,
+  "agency_logo": "https://dbz-images.dubizzle.com/profiles/property_agency/2026/03/17/2a693e0eeba0421db3a94e4a8a777482-.jpg?impolicy=agency",
+  "agency_name": "Lorana Properties",
+  "agency_slug": "lorana-properties-300393",
+  "agent_profile_url": "https://uae.dubizzle.com/property-agents/lorana-properties-191110/",
+  "bio": {
+   "ar": "I'm Mohammed Shafraz, a Dubai real estate professional passionate about helping people find the right property and turn opportunities into smart investments. From off-plan developments and secondary market properties to luxury and ultra-luxury residences, I offer personalised guidance tailored to every client's goals.With experience at Unique Properties and Range International Property Investment, along with a background as a Branch Manager in the financial sector, I combine real estate expertise with a strong understanding of finance and investment strategy.Whether you're buying your first home, selling a property, searching for an exclusive luxury residence, or building your investment portfolio, I provide end-to-end support from A to Z — with honest advice, market insight, and a commitment to your success.Your property journey deserves more than a transaction. It deserves the right guidance, the right strategy, and the right results.",
+   "en": "I'm Mohammed Shafraz, a Dubai real estate professional passionate about helping people find the right property and turn opportunities into smart investments. From off-plan developments and secondary market properties to luxury and ultra-luxury residences, I offer personalised guidance tailored to every client's goals.With experience at Unique Properties and Range International Property Investment, along with a background as a Branch Manager in the financial sector, I combine real estate expertise with a strong understanding of finance and investment strategy.Whether you're buying your first home, selling a property, searching for an exclusive luxury residence, or building your investment portfolio, I provide end-to-end support from A to Z — with honest advice, market insight, and a commitment to your success.Your property journey deserves more than a transaction. It deserves the right guidance, the right strategy, and the right results."
+  },
+  "bln": null,
+  "breadcrumbs": [
+   {
+    "title": "",
+    "url": "https://uae.dubizzle.com/",
+    "url_path": ""
+   },
+   {
+    "title": "Real Estate Agencies in UAE",
+    "url": "https://uae.dubizzle.com/property-agencies/",
+    "url_path": "/property-agencies/"
+   },
+   {
+    "title": "Lorana Properties",
+    "url": "https://uae.dubizzle.com/property-agencies/lorana-properties-300393/",
+    "url_path": "/property-agencies/lorana-properties-300393/"
+   },
+   {
+    "title": "Mohammed Shafraz Habeeb Mohammed",
+    "url": ""
+   }
+  ],
+  "brn": "74033",
+  "category_details": null,
+  "created_at": "2026-03-24T15:57:46.138497Z",
+  "email": "shafraz.habeeb@loranaproperties.com",
+  "experience": 3,
+  "external_id": 2709440,
+  "fallback_number": null,
+  "id": 191110,
+  "is_emirati_agent": false,
+  "languages": [
+   {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   {
+    "ar": "الأردية / الهندية",
+    "en": "Urdu / Hindi"
+   },
+   {
+    "ar": "اللغة الماليالامية",
+    "en": "Malayalam"
+   },
+   {
+    "ar": "التاميلية",
+    "en": "Tamil"
+   },
+   {
+    "ar": "السنهالية",
+    "en": "Sinhalese"
+   }
+  ],
+  "license_numbers": [
+   {
+    "name": {
+     "ar": "رقم تسجيل الوسيط",
+     "en": "BRN"
+    },
+    "tooltip": {
+     "ar": "رقم تسجيل الوسيط مخصص للوكلاء العاملين في شركات عقارية مسجلة لدى هيئة تنظيم عقارات دبي",
+     "en": "The Broker Registration Number issued to agents working for RERA-registered brokerages in Dubai"
+    },
+    "value": "74033"
+   }
+  ],
+  "mobile_number": "+971504819476",
+  "name": {
+   "ar": "محمد شفراز حبيب محمد",
+   "en": "Mohammed Shafraz Habeeb Mohammed"
+  },
+  "phone_number": null,
+  "profile_completed": true,
+  "profile_pic": "https://dbz-images.dubizzle.com/profiles/agent_profile/2026/05/17/fa4808165b974ca6ab6a650b6be144e8-.jpg?impolicy=agent",
+  "properties": {
+   "checked": {
+    "label": "Checked",
+    "query": "(email:\"shafraz.habeeb@loranaproperties.com\") AND (verification_state:\"checked\")"
+   },
+   "total": {
+    "label": "Total",
+    "query": "email:shafraz.habeeb@loranaproperties.com"
+   },
+   "truchecked": {
+    "label": "Trucheck",
+    "query": "(email:\"shafraz.habeeb@loranaproperties.com\") AND (verification_state:\"truchecked\")"
+   }
+  },
+  "proxy_number": null,
+  "service_areas": [
+   {
+    "ar": "دبي",
+    "en": "Dubai"
+   },
+   {
+    "ar": "أبوظبي",
+    "en": "Abu Dhabi"
+   },
+   {
+    "ar": "الشارقة",
+    "en": "Sharjah"
+   },
+   {
+    "ar": "رأس الخيمة",
+    "en": "Ras Al Khaimah"
+   },
+   {
+    "ar": "عجمان",
+    "en": "Ajman"
+   }
+  ],
+  "slug": "lorana-properties-191110",
+  "social_media": [],
+  "specialities": [
+   {
+    "ar": "بيع العقارات السكنية",
+    "en": "Residential Sales"
+   },
+   {
+    "ar": "تأجير العقارات السكنية",
+    "en": "Residential Leasing"
+   },
+   {
+    "ar": "بيع العقارات التجارية",
+    "en": "Commercial Sales"
+   },
+   {
+    "ar": "تأجير العقارات التجارية",
+    "en": "Commercial Leasing"
+   },
+   {
+    "ar": "البيع على الخارطة",
+    "en": "Off-Plan Sales"
+   }
+  ],
+  "target_phone_number": null,
+  "updated_at": "2026-12-05T09:51:35.127355Z",
+  "whatsapp_number": "+971504819476"
+ },
+ "amenities": [
+  {
+   "id": 657,
+   "name": {
+    "ar": "شرفة",
+    "en": "Balcony"
+   }
+  },
+  {
+   "id": 660,
+   "name": {
+    "ar": "حمام سباحة  مشترك",
+    "en": "Shared Pool"
+   }
+  }
+ ],
+ "badges": [],
+ "bathrooms": 3,
+ "bedrooms": 2,
+ "breadcrumbs": [
+  {
+   "": "https://dubai.dubizzle.com/"
+  },
+  {
+   "Apartments for rent in دبي": "https://dubai.dubizzle.com/ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/"
+  },
+  {
+   "DIFC": "https://dubai.dubizzle.com/ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/in/difc/59/"
+  },
+  {
+   "Burj Daman": "https://dubai.dubizzle.com/ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/in/burj-daman/73032/"
+  },
+  {
+   "Bayut-S-5096-SW": ""
+  }
+ ],
+ "building": null,
+ "categories": [
+  {
+   "id": 24,
+   "name": {
+    "ar": "شقة للإيجار",
+    "en": "Apartment"
+   },
+   "slug": "apartmentflat"
+  },
+  {
+   "id": 1743,
+   "name": {
+    "ar": "وحدات سكنية للإيجار",
+    "en": "Residential"
+   },
+   "slug": "residential"
+  },
+  {
+   "id": 3,
+   "name": {
+    "ar": "عقار للإيجار",
+    "en": "Property for Rent"
+   },
+   "slug": "property-for-rent"
+  }
+ ],
+ "category_id": 24,
+ "chat_enabled": false,
+ "completion_status": null,
+ "coordinates": {
+  "lat": 25.211061,
+  "lng": 55.28204
+ },
+ "country_site_id": 4,
+ "description": {
+  "ar": "Lorana Properties is proud to present this spacious and well-designed 2-bedroom apartment for rent in Burj Daman, DIFC, Dubai. Offering a generous layout, modern living spaces, and a prestigious address, this apartment is ideal for tenants seeking comfort, style, and convenience in one of Dubai’s most sought-after locations.<br><br>Featuring a substantial built-up area of 1,545.69 sq. ft., the apartment offers bright interiors, spacious living areas, and a practical floor plan designed to enhance everyday living.<br><br>Property Features:<br><br>2 Bedrooms<br>3 Bathrooms<br>Spacious 1,545.69 Sq. Ft<br>Bright Living & Dining Area<br>Spacious and Functional Floor Plan<br>Built-in Wardrobes<br>Modern Interior Finishes<br>Well-Designed Kitchen<br>Comfortable Bedroom Spaces<br>Ideal for Comfortable Family Living<br><br>Building Amenities:<br><br>Swimming Pool<br>Fully Equipped Gym<br>24/7 Security<br>Concierge Services<br>High-Speed Elevators<br>Premium Residential Facilities<br><br>Location Highlights:<br><br>Located in the prestigious Burj Daman in Dubai International Financial Centre (DIFC), the property offers convenient access to major roads, business hubs, fine dining restaurants, retail outlets, and popular lifestyle destinations. With its prime location and spacious layout, this apartment is an excellent choice for tenants seeking an upscale urban lifestyle in the heart of Dubai.<br><br>Contact Lorana Properties today to arrange a viewing of this spacious 2-bedroom apartment with 3 bathrooms in Burj Daman, DIFC, Dubai",
+  "en": "Lorana Properties is proud to present this spacious and well-designed 2-bedroom apartment for rent in Burj Daman, DIFC, Dubai. Offering a generous layout, modern living spaces, and a prestigious address, this apartment is ideal for tenants seeking comfort, style, and convenience in one of Dubai’s most sought-after locations.<br><br>Featuring a substantial built-up area of 1,545.69 sq. ft., the apartment offers bright interiors, spacious living areas, and a practical floor plan designed to enhance everyday living.<br><br>Property Features:<br><br>2 Bedrooms<br>3 Bathrooms<br>Spacious 1,545.69 Sq. Ft<br>Bright Living & Dining Area<br>Spacious and Functional Floor Plan<br>Built-in Wardrobes<br>Modern Interior Finishes<br>Well-Designed Kitchen<br>Comfortable Bedroom Spaces<br>Ideal for Comfortable Family Living<br><br>Building Amenities:<br><br>Swimming Pool<br>Fully Equipped Gym<br>24/7 Security<br>Concierge Services<br>High-Speed Elevators<br>Premium Residential Facilities<br><br>Location Highlights:<br><br>Located in the prestigious Burj Daman in Dubai International Financial Centre (DIFC), the property offers convenient access to major roads, business hubs, fine dining restaurants, retail outlets, and popular lifestyle destinations. With its prime location and spacious layout, this apartment is an excellent choice for tenants seeking an upscale urban lifestyle in the heart of Dubai.<br><br>Contact Lorana Properties today to arrange a viewing of this spacious 2-bedroom apartment with 3 bathrooms in Burj Daman, DIFC, Dubai"
+ },
+ "dubailand_listing_validation_url": null,
+ "email": "shafraz.habeeb@loranaproperties.com",
+ "encoded_object_id": "aXRlbTo0OjI6MjQ6MjgyMjY5ODE=",
+ "external_id": 17232724,
+ "featured_listing": false,
+ "feed_id": null,
+ "has_dld_history": false,
+ "has_email": true,
+ "has_project_whatsapp": false,
+ "has_sms_number": true,
+ "has_whatsapp_number": true,
+ "is_cfm741205": false,
+ "is_duplicated": false,
+ "is_premium_ad": true,
+ "is_price_hidden": false,
+ "is_tern_eligible": false,
+ "is_verified": true,
+ "leads": {},
+ "listed_by": {
+  "id": "AG",
+  "name": {
+   "ar": "الوسيط",
+   "en": "Agent"
+  }
+ },
+ "listing_id": 28226981,
+ "location_path": [
+  {
+   "id": 3,
+   "name": {
+    "ar": "الإمارات",
+    "en": "UAE"
+   }
+  },
+  {
+   "id": 199,
+   "name": {
+    "ar": "دبي",
+    "en": "Dubai"
+   }
+  },
+  {
+   "id": 59,
+   "name": {
+    "ar": "مركز دبي المالي العالمي",
+    "en": "DIFC"
+   }
+  },
+  {
+   "id": 73032,
+   "name": {
+    "ar": "برج ضمان",
+    "en": "Burj Daman"
+   }
+  }
+ ],
+ "mortgage_calculator": null,
+ "mortgage_calculator_url": null,
+ "name": {
+  "ar": "FURNISHED | VACANT | BURJ KHALIFA AND ZABEEL VIEW",
+  "en": "FURNISHED | VACANT | BURJ KHALIFA AND ZABEEL VIEW"
+ },
+ "new_project_info": null,
+ "offplan_project_info": null,
+ "payment_frequency": {
+  "ar": "سنويا",
+  "en": "Yearly"
+ },
+ "phone_number": "+971504819476",
+ "photos": [
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/fa112b5699e14fc7886a84b6a5b5ef24-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/fa112b5699e14fc7886a84b6a5b5ef24-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/bd1be201610a430896934fb71a64b219-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/bd1be201610a430896934fb71a64b219-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/63686ce5d17f4a41b2d10c3e5e25a945-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/63686ce5d17f4a41b2d10c3e5e25a945-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/e15de7cef9f74c37b480c9ecd5dcef74-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/e15de7cef9f74c37b480c9ecd5dcef74-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/8a24f3bdb41648ffba7073b700fe6d2d-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/8a24f3bdb41648ffba7073b700fe6d2d-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/835fae40f39e4d408c05a1cd8f5fc900-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/835fae40f39e4d408c05a1cd8f5fc900-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/469168bbb1724b318853112e2fc8a18a-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/469168bbb1724b318853112e2fc8a18a-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/ec9db92e6a4e450f8b796ef95b07f308-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/ec9db92e6a4e450f8b796ef95b07f308-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/1f74ae7303f7461bb031b54bb288a9ed-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/1f74ae7303f7461bb031b54bb288a9ed-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/a354f83f62de46c0b56a50cf9c2be88b-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/a354f83f62de46c0b56a50cf9c2be88b-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/5b20356641634c17ba690589f4c09bc9-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/5b20356641634c17ba690589f4c09bc9-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/7a720a543758436bb6c543c2dcf0301d-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/7a720a543758436bb6c543c2dcf0301d-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/889f1c41a197477a90a3289e383f400d-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/889f1c41a197477a90a3289e383f400d-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/abe8d9f4c9cf479a861e673f2d279737-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/abe8d9f4c9cf479a861e673f2d279737-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/5029d44024ef491eaaac6c46e829f141-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/5029d44024ef491eaaac6c46e829f141-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/8a0ccc1650234592b56ff8030d1927f6-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/8a0ccc1650234592b56ff8030d1927f6-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/8be7eb4a6b2940e9b347d791fe164390-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/17/162967ad-611d-48fc-a45e-923bf5812192/8be7eb4a6b2940e9b347d791fe164390-.jpg?impolicy=carousel"
+  }
+ ],
+ "plot_area": 0,
+ "posted_by": null,
+ "posted_on": "1794918274",
+ "price": 220000,
+ "price_drop": null,
+ "promoted": false,
+ "property_availability_status": "Unknown",
+ "property_info": [
+  {
+   "id": "property_type",
+   "label": {
+    "ar": "نوع",
+    "en": "Type"
+   },
+   "value": {
+    "ar": "شقة",
+    "en": "Apartment"
+   }
+  },
+  {
+   "id": "purpose",
+   "label": {
+    "ar": "الغرض من البحث",
+    "en": "Purpose"
+   },
+   "value": {
+    "ar": "للإيجار",
+    "en": "Rent"
+   }
+  },
+  {
+   "id": "furnished",
+   "label": {
+    "ar": "مفروشة/ غير مفروشة",
+    "en": "Furnishing"
+   },
+   "value": {
+    "ar": "مفروشة",
+    "en": "Furnished"
+   }
+  },
+  {
+   "id": "updated_at",
+   "label": {
+    "ar": "محدث",
+    "en": "Updated"
+   },
+   "value": {
+    "ar": "1796463430",
+    "en": "1796463430"
+   }
+  }
+ ],
+ "property_reference": "Bayut-S-5096-SW",
+ "rent_is_paid": {
+  "id": "YR",
+  "name": {
+   "ar": "سنويا",
+   "en": "Yearly"
+  }
+ },
+ "rera_details": [
+  {
+   "id": "rera_registration_number",
+   "label": {
+    "ar": "ريرا",
+    "en": "RERA"
+   },
+   "tooltip": {
+    "ar": "رقم الترخيص الصادر عن مؤسسة التنظيم العقاري في دبي",
+    "en": "The licence number issued by Dubai's Real Estate Regulatory Agency",
+    "title": {
+     "ar": "ريرا",
+     "en": "RERA"
+    }
+   },
+   "tooltip_type": "text",
+   "value": {
+    "ar": "57500",
+    "en": "57500"
+   }
+  },
+  {
+   "id": "property_reference",
+   "label": {
+    "ar": "الرقم المرجعي",
+    "en": "Reference ID"
+   },
+   "value": {
+    "ar": "Bayut-S-5096-SW",
+    "en": "Bayut-S-5096-SW"
+   }
+  },
+  {
+   "id": "brn",
+   "label": {
+    "ar": "BRN (DLD)",
+    "en": "BRN (DLD)"
+   },
+   "tooltip": {
+    "ar": "رقم تسجيل الوسيط مخصص للوكلاء العاملين في شركات عقارية مسجلة لدى هيئة تنظيم عقارات دبي",
+    "en": "The Broker Registration Number issued to agents working for RERA-registered brokerages in Dubai",
+    "title": {
+     "ar": "BRN (DLD)",
+     "en": "BRN (DLD)"
+    }
+   },
+   "tooltip_type": "text",
+   "value": {
+    "ar": "74033",
+    "en": "74033"
+   }
+  }
+ ],
+ "room_type": null,
+ "sale_type": null,
+ "sale_type_2": null,
+ "section_slug": "property-for-rent",
+ "short_url": "https://dubizzle.com/s/DfBu1Ht",
+ "short_url_v2": "https://www.dubizzle.com/t/BK1OVJ",
+ "show_agency_type_badge": {
+  "id": "AG",
+  "name": {
+   "ar": "الوسيط",
+   "en": "Agent"
+  },
+  "value": false
+ },
+ "site_id": 2,
+ "size": 1546,
+ "summary": [
+  {
+   "id": "bedrooms",
+   "label": {
+    "ar": "غرف النوم",
+    "en": "Bedrooms"
+   },
+   "value": {
+    "ar": 2,
+    "en": 2
+   }
+  },
+  {
+   "id": "bathrooms",
+   "label": {
+    "ar": "الحمامات",
+    "en": "Bathrooms"
+   },
+   "value": {
+    "ar": 3,
+    "en": 3
+   }
+  },
+  {
+   "id": "size",
+   "label": {
+    "ar": "حجم",
+    "en": "Size"
+   },
+   "value": {
+    "ar": 1546.0,
+    "en": 1546.0
+   }
+  }
+ ],
+ "tour_url": "",
+ "unique_key": "item:4:2:24:28226981",
+ "upgrade_url": null,
+ "uuid": "b6956227-6161-4bab-8a2c-6dba025b9516",
+ "verification_state": "checked",
+ "verified_at": null,
+ "video_url": "",
+ "zoned_for": null
+}

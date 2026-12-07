@@ -1,0 +1,622 @@
+{
+ "absolute_url": {
+  "ar": "https://dubai.dubizzle.com/ar/new-projects/reportage-properties-developer/reportage-hills/",
+  "en": "https://dubai.dubizzle.com/new-projects/reportage-properties-developer/reportage-hills/"
+ },
+ "ad_ops": {
+  "ad_unit": "property-for-sale residential townhouse",
+  "completion_status": "off-plan",
+  "emirate": "dubai",
+  "image_url": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=dpv",
+  "lang": "en",
+  "language": "en",
+  "loc": "UAE,Dubai,R. Hills",
+  "page_type": "dpv",
+  "place_id": "3,199,70644",
+  "site": "dubai",
+  "site_cat_1": "property-for-sale",
+  "site_cat_2": "residential",
+  "site_cat_3": "townhouse"
+ },
+ "agency_lead_external_id": 100062,
+ "agent_profile_lead_external_id": 2651057,
+ "amenities": [
+  {
+   "id": 4,
+   "title": {
+    "ar": "مكان مخصص للشواء",
+    "en": "Barbeque Area"
+   }
+  },
+  {
+   "id": 7,
+   "title": {
+    "ar": "نظام تبريد مركزي",
+    "en": "Centrally Air-Conditioned"
+   }
+  },
+  {
+   "id": 22,
+   "title": {
+    "ar": "معاد التسليم",
+    "en": "Gym or Health Club"
+   }
+  },
+  {
+   "id": 34,
+   "title": {
+    "ar": "منطقة لعب للأطفال",
+    "en": "Kids Play Area"
+   }
+  },
+  {
+   "id": 45,
+   "title": {
+    "ar": "مسبح",
+    "en": "Swimming Pool"
+   }
+  },
+  {
+   "id": 68,
+   "title": {
+    "ar": "مواقف سيارات",
+    "en": "Parking Spaces"
+   }
+  }
+ ],
+ "breadcrumbs": [
+  {
+   "title": "",
+   "url": "https://dubai.dubizzle.com/",
+   "url_path": ""
+  },
+  {
+   "title": "New Projects in Dubai",
+   "url": "https://dubai.dubizzle.com/new-projects/residential/",
+   "url_path": "/new-projects/residential/"
+  },
+  {
+   "title": "R. Hills",
+   "url": ""
+  }
+ ],
+ "brochure_url": "https://new-projects-docs.dubizzle.com/new-projects/r-hills/brochure/WDqcZrSZ5pXdo0IcuTHNivcwY1y1YvzLMK4awcaA.pdf",
+ "categories_v2": [
+  {
+   "ids": [
+    2797,
+    1742,
+    2
+   ],
+   "name": {
+    "ar": [
+     "تاونهاوس",
+     "سكني للبيع",
+     "عقار للبيع"
+    ],
+    "en": [
+     "Townhouse",
+     "Residential",
+     "Property for Sale"
+    ]
+   },
+   "slug": [
+    "townhouse",
+    "residential",
+    "property-for-sale"
+   ],
+   "slug_paths": [
+    "property-for-sale/residential/townhouse",
+    "property-for-sale/residential",
+    "property-for-sale"
+   ]
+  }
+ ],
+ "child_projects": null,
+ "child_status_breakdown": null,
+ "completion_percentage": 0,
+ "coordinates": {
+  "lat": 25.018318999999998,
+  "lng": 55.2358203645544
+ },
+ "description": {
+  "ar": "<p>هناك من يحلم بعيش حياة أفضل في دبي، واليوم، أصبح تحقيق هذا الحلم قريباً في مشروع ريبورتاج هيلز السكني. بعد الانتهاء من أعماله الإنشائية، سيشتمل هذا المشروع الجديد على منازل تاون هاوس عصرية مؤلفة من ثلاث وأربع غرف نوم. ستجهز المنازل بشرفات، ونوافذ زجاجية مزدوجة، وأنظمة تكييف مركزية، وخزائن ألبسة، ومطابخ عصرية، وغيرها.</p><p>سيحظى سكان مشروع ريبورتاج هيلز بتوفر مواقف سيارات، وخدمات الإنترنت وغيرها. يمكن القول أن السكن في هذا المشروع سيضمن لجميع السكان حياة من الرفاهية والراحة في جميع الأوقات.</p>",
+  "en": "<p>Reportage Hills is a townhouse community in Dubailand, offering a perfect blend of style, functionality and modern living. Featuring 3 to 5-bedroom townhouses, each home is designed with exquisite finishes and elegant details. The development includes a collection of thoughtfully crafted homes that reflect both sophistication and modernity, catering to the needs of contemporary families.</p><p>Each townhouse at Reportage Hills is equipped with premium features, such as custom R. signature accessories, private balconies or terraces, fully tiled bathrooms and built-in wardrobes. Double-glazed windows, central air conditioning and satellite connectivity provide comfort and convenience, while high-speed fibre optic internet ensures residents stay connected. Private parking, contemporary kitchens with quality cabinets and countertops, and attention to detail throughout further enhance the living experience. Reportage Hills offers the perfect combination of practicality and luxury, ensuring a comfortable, elevated lifestyle for its residents.</p>"
+ },
+ "developer": {
+  "absolute_url": {
+   "ar": "https://dubai.dubizzle.com/ar/new-projects/developer/reportage-properties-developer/",
+   "en": "https://dubai.dubizzle.com/new-projects/developer/reportage-properties-developer/"
+  },
+  "address": {
+   "ar": "أبو ظبي",
+   "en": "Abu Dhabi"
+  },
+  "description": {
+   "ar": "With over 20 years of experience, Reportage Properties is one of the largest private developers in the United Arab Emirates, with projects in Abu Dhabi, Dubai, and now Egypt.",
+   "en": "With over 20 years of experience, Reportage Properties is one of the largest private developers in the United Arab Emirates, with projects in Abu Dhabi, Dubai, and now Egypt."
+  },
+  "external_id": 416,
+  "id": 28,
+  "logo": {
+   "main": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/baf7530a630f4675a776e50470b08357-.jpg?impolicy=agency",
+   "main_retina": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/baf7530a630f4675a776e50470b08357-.jpg?impolicy=agency",
+   "micro": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/baf7530a630f4675a776e50470b08357-.jpg?impolicy=agency",
+   "micro_retina": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/baf7530a630f4675a776e50470b08357-.jpg?impolicy=agency",
+   "thumb": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/baf7530a630f4675a776e50470b08357-.jpg?impolicy=agency",
+   "thumb_retina": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/baf7530a630f4675a776e50470b08357-.jpg?impolicy=agency"
+  },
+  "name": {
+   "ar": "ريبورتاج العقارية",
+   "en": "Reportage Properties"
+  },
+  "slug": "reportage-properties-developer-28"
+ },
+ "handover_date": "Q4 2028",
+ "has_agency_lead_whatsapp": true,
+ "has_cpl_whatsapp": true,
+ "id": 10653,
+ "images": [
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=dpv",
+   "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=carousel",
+   "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=carousel",
+   "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=lpv",
+   "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/2b81bc30782d44aab8b08a9aa52a9793-.webp?impolicy=lpv",
+   "title": "Cover Image"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/eda746629bcb48ee961ad3e4dc13b6e0-.webp?impolicy=dpv",
+   "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/eda746629bcb48ee961ad3e4dc13b6e0-.webp?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/eda746629bcb48ee961ad3e4dc13b6e0-.webp?impolicy=carousel",
+   "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/eda746629bcb48ee961ad3e4dc13b6e0-.webp?impolicy=carousel",
+   "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/eda746629bcb48ee961ad3e4dc13b6e0-.webp?impolicy=lpv",
+   "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/eda746629bcb48ee961ad3e4dc13b6e0-.webp?impolicy=lpv",
+   "title": "Marketing Image 1"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/885e5f3d88e5478084eb9881ef06937b-.webp?impolicy=dpv",
+   "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/885e5f3d88e5478084eb9881ef06937b-.webp?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/885e5f3d88e5478084eb9881ef06937b-.webp?impolicy=carousel",
+   "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/885e5f3d88e5478084eb9881ef06937b-.webp?impolicy=carousel",
+   "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/885e5f3d88e5478084eb9881ef06937b-.webp?impolicy=lpv",
+   "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/885e5f3d88e5478084eb9881ef06937b-.webp?impolicy=lpv",
+   "title": "Marketing Image 2"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/f004c4c8f78c4efdb909e1294fd1e7d8-.webp?impolicy=dpv",
+   "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/f004c4c8f78c4efdb909e1294fd1e7d8-.webp?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/f004c4c8f78c4efdb909e1294fd1e7d8-.webp?impolicy=carousel",
+   "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/f004c4c8f78c4efdb909e1294fd1e7d8-.webp?impolicy=carousel",
+   "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/f004c4c8f78c4efdb909e1294fd1e7d8-.webp?impolicy=lpv",
+   "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/f004c4c8f78c4efdb909e1294fd1e7d8-.webp?impolicy=lpv",
+   "title": "Marketing Image 3"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/1706b677b9fb4a2ca71753cd42cea3a9-.webp?impolicy=dpv",
+   "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/1706b677b9fb4a2ca71753cd42cea3a9-.webp?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/1706b677b9fb4a2ca71753cd42cea3a9-.webp?impolicy=carousel",
+   "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/1706b677b9fb4a2ca71753cd42cea3a9-.webp?impolicy=carousel",
+   "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/1706b677b9fb4a2ca71753cd42cea3a9-.webp?impolicy=lpv",
+   "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/1706b677b9fb4a2ca71753cd42cea3a9-.webp?impolicy=lpv",
+   "title": "Marketing Image 4"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/9f6918d9717e483c927273a935dd9ffd-.webp?impolicy=dpv",
+   "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/9f6918d9717e483c927273a935dd9ffd-.webp?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/9f6918d9717e483c927273a935dd9ffd-.webp?impolicy=carousel",
+   "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/9f6918d9717e483c927273a935dd9ffd-.webp?impolicy=carousel",
+   "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/9f6918d9717e483c927273a935dd9ffd-.webp?impolicy=lpv",
+   "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/b6fc54bb-d693-427a-9ceb-27d6f30327ad/9f6918d9717e483c927273a935dd9ffd-.webp?impolicy=lpv",
+   "title": "Marketing Image 5"
+  }
+ ],
+ "is_cpl_preferred": false,
+ "is_master_project": false,
+ "location": {
+  "id": 70644,
+  "meta_location": {
+   "ar": "ر. هيلز",
+   "en": "R. Hills"
+  },
+  "name": {
+   "ar": "ر. هيلز",
+   "en": "R. Hills"
+  },
+  "path": {
+   "ar": "ر. هيلز, دبي",
+   "en": "R. Hills, Dubai"
+  },
+  "uuid": "768deb39ff774ba78ac1fdff5feb3e45"
+ },
+ "location_path": [
+  {
+   "id": 199,
+   "name": {
+    "ar": "دبي",
+    "en": "Dubai"
+   },
+   "type": "emirate"
+  },
+  {
+   "id": 70644,
+   "name": {
+    "ar": "ر. هيلز",
+    "en": "R. Hills"
+   },
+   "type": "neighbourhood"
+  }
+ ],
+ "master_plan_images": [],
+ "name": {
+  "ar": "ر. هيلز",
+  "en": "R. Hills"
+ },
+ "payment_plans": [
+  {
+   "id": "plan-a",
+   "name": {
+    "ar": "الخطة A",
+    "en": "Plan A"
+   },
+   "payment_breakdown": {
+    "down_payment": {
+     "completion_percentage": null,
+     "name": {
+      "ar": "دفعة مقدمة",
+      "en": "Down Payment"
+     },
+     "payment_month": null,
+     "value_percentage": 20
+    },
+    "handover_payment": {
+     "completion_percentage": null,
+     "name": {
+      "ar": "عند التسليم",
+      "en": "On Handover"
+     },
+     "payment_month": null,
+     "value_percentage": 70
+    },
+    "post_handover_payment": {
+     "completion_percentage": null,
+     "installments": null,
+     "name": {
+      "ar": "بعد التسليم",
+      "en": "Post Handover"
+     },
+     "number_of_payments": null,
+     "payment_month": null,
+     "value_percentage": null
+    },
+    "pre_handover_payment": {
+     "installments": [
+      {
+       "description": {
+        "ar": "Within 7 months from booking",
+        "en": "Within 7 months from booking"
+       },
+       "description_localized": {
+        "ar": "",
+        "en": "Within 7 months from booking"
+       },
+       "value_percentage": 10
+      }
+     ],
+     "name": {
+      "ar": "قبل التسليم",
+      "en": "Pre Handover"
+     },
+     "number_of_payments": 1,
+     "value_percentage": 10
+    }
+   },
+   "payment_type": "milestones"
+  },
+  {
+   "id": "plan-b",
+   "name": {
+    "ar": "الخطة B",
+    "en": "Plan B"
+   },
+   "payment_breakdown": {
+    "down_payment": {
+     "completion_percentage": null,
+     "name": {
+      "ar": "دفعة مقدمة",
+      "en": "Down Payment"
+     },
+     "payment_month": null,
+     "value_percentage": 30
+    },
+    "handover_payment": {
+     "completion_percentage": null,
+     "name": {
+      "ar": "عند التسليم",
+      "en": "On Handover"
+     },
+     "payment_month": null,
+     "value_percentage": 70
+    },
+    "post_handover_payment": {
+     "completion_percentage": null,
+     "installments": null,
+     "name": {
+      "ar": "بعد التسليم",
+      "en": "Post Handover"
+     },
+     "number_of_payments": null,
+     "payment_month": null,
+     "value_percentage": null
+    },
+    "pre_handover_payment": {
+     "installments": null,
+     "name": {
+      "ar": "قبل التسليم",
+      "en": "Pre Handover"
+     },
+     "number_of_payments": 0,
+     "value_percentage": null
+    }
+   },
+   "payment_type": "milestones"
+  }
+ ],
+ "project_id": 2374,
+ "project_status": {
+  "ar": "قيد الإنشاء",
+  "en": "Under Construction",
+  "filter": "uc"
+ },
+ "project_unit_details": [
+  {
+   "details": [
+    {
+     "layout_types": [
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/5e9f6a5d5add4ef1879d0ce6ba9d2674-.jpg?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/5e9f6a5d5add4ef1879d0ce6ba9d2674-.jpg?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/5e9f6a5d5add4ef1879d0ce6ba9d2674-.jpg?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/5e9f6a5d5add4ef1879d0ce6ba9d2674-.jpg?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/5e9f6a5d5add4ef1879d0ce6ba9d2674-.jpg?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/5e9f6a5d5add4ef1879d0ce6ba9d2674-.jpg?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type A",
+       "price": 0,
+       "price_range": [],
+       "size": 2289,
+       "size_range": [
+        2289
+       ]
+      },
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/931b52e9a9214ddb9421a237af448d33-.webp?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/931b52e9a9214ddb9421a237af448d33-.webp?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/931b52e9a9214ddb9421a237af448d33-.webp?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/931b52e9a9214ddb9421a237af448d33-.webp?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/931b52e9a9214ddb9421a237af448d33-.webp?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/931b52e9a9214ddb9421a237af448d33-.webp?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type B",
+       "price": 0,
+       "price_range": [],
+       "size": 2289,
+       "size_range": [
+        2289
+       ]
+      },
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/97c6938155ea472da87aeae8a5409612-.jpg?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/97c6938155ea472da87aeae8a5409612-.jpg?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/97c6938155ea472da87aeae8a5409612-.jpg?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/97c6938155ea472da87aeae8a5409612-.jpg?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/97c6938155ea472da87aeae8a5409612-.jpg?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/97c6938155ea472da87aeae8a5409612-.jpg?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type C",
+       "price": 2590000,
+       "price_range": [
+        2590000
+       ],
+       "size": 1902,
+       "size_range": [
+        1902
+       ]
+      }
+     ],
+     "number_of_beds": 3,
+     "sub_section_name": {
+      "ar": "3 غرف",
+      "en": "3 Beds"
+     }
+    },
+    {
+     "layout_types": [
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/26b7348ee7a54f44a6820d2e6efbb25d-.jpg?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/26b7348ee7a54f44a6820d2e6efbb25d-.jpg?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/26b7348ee7a54f44a6820d2e6efbb25d-.jpg?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/26b7348ee7a54f44a6820d2e6efbb25d-.jpg?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/26b7348ee7a54f44a6820d2e6efbb25d-.jpg?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/26b7348ee7a54f44a6820d2e6efbb25d-.jpg?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type A",
+       "price": 0,
+       "price_range": [],
+       "size": 2335,
+       "size_range": [
+        2335
+       ]
+      },
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/df851c458b55492fbb4952d2fbf401b9-.webp?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/df851c458b55492fbb4952d2fbf401b9-.webp?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/df851c458b55492fbb4952d2fbf401b9-.webp?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/df851c458b55492fbb4952d2fbf401b9-.webp?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/df851c458b55492fbb4952d2fbf401b9-.webp?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/df851c458b55492fbb4952d2fbf401b9-.webp?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type B",
+       "price": 0,
+       "price_range": [],
+       "size": 2335,
+       "size_range": [
+        2335
+       ]
+      },
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/7815b3dcaa7c425cb8a908bffa5e4eb0-.jpg?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/7815b3dcaa7c425cb8a908bffa5e4eb0-.jpg?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/7815b3dcaa7c425cb8a908bffa5e4eb0-.jpg?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/7815b3dcaa7c425cb8a908bffa5e4eb0-.jpg?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/7815b3dcaa7c425cb8a908bffa5e4eb0-.jpg?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/7815b3dcaa7c425cb8a908bffa5e4eb0-.jpg?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type C",
+       "price": 3400000,
+       "price_range": [
+        3400000
+       ],
+       "size": 1912,
+       "size_range": [
+        1912
+       ]
+      }
+     ],
+     "number_of_beds": 4,
+     "sub_section_name": {
+      "ar": "4 غرف",
+      "en": "4 Beds"
+     }
+    },
+    {
+     "layout_types": [
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/a2ae5e565004428883adb39e3bef3b17-.jpg?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/a2ae5e565004428883adb39e3bef3b17-.jpg?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/a2ae5e565004428883adb39e3bef3b17-.jpg?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/a2ae5e565004428883adb39e3bef3b17-.jpg?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/a2ae5e565004428883adb39e3bef3b17-.jpg?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/a2ae5e565004428883adb39e3bef3b17-.jpg?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type A",
+       "price": 0,
+       "price_range": [],
+       "size": 2940,
+       "size_range": [
+        2940
+       ]
+      },
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/585fe99939fc4c6d9d35f32705ae7335-.webp?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/585fe99939fc4c6d9d35f32705ae7335-.webp?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/585fe99939fc4c6d9d35f32705ae7335-.webp?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/585fe99939fc4c6d9d35f32705ae7335-.webp?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/585fe99939fc4c6d9d35f32705ae7335-.webp?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/23/a72e7229-c9c3-4162-95e2-fe95c5320f26/585fe99939fc4c6d9d35f32705ae7335-.webp?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type B",
+       "price": 0,
+       "price_range": [],
+       "size": 2940,
+       "size_range": [
+        2940
+       ]
+      },
+      {
+       "floorplans": [
+        {
+         "main": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/4d4e3df3e49a4b9bb43483e0109565a1-.jpg?impolicy=dpv",
+         "main_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/4d4e3df3e49a4b9bb43483e0109565a1-.jpg?impolicy=dpv",
+         "micro": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/4d4e3df3e49a4b9bb43483e0109565a1-.jpg?impolicy=carousel",
+         "micro_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/4d4e3df3e49a4b9bb43483e0109565a1-.jpg?impolicy=carousel",
+         "thumb": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/4d4e3df3e49a4b9bb43483e0109565a1-.jpg?impolicy=lpv",
+         "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/01/20/887d9195-de17-44cd-a5ea-4f0719f54389/4d4e3df3e49a4b9bb43483e0109565a1-.jpg?impolicy=lpv",
+         "title": ""
+        }
+       ],
+       "layout_type": "Type C",
+       "price": 4100000,
+       "price_range": [
+        4100000
+       ],
+       "size": 2404,
+       "size_range": [
+        2404
+       ]
+      }
+     ],
+     "number_of_beds": 5,
+     "sub_section_name": {
+      "ar": "5 غرف",
+      "en": "5 Beds"
+     }
+    }
+   ],
+   "name": {
+    "ar": "وحدات تاون هاوس",
+    "en": "Townhouses"
+   },
+   "starting_from": 2590000
+  }
+ ],
+ "recommended_new_projects": {
+  "filter_string": "(NOT slug:/reportage-properties-developer/reportage-hills/) AND (city.id=2)",
+  "index_name": "property_new_projects.com",
+  "location_id": 199,
+  "location_name": {
+   "ar": "دبي",
+   "en": "Dubai"
+  },
+  "project_link": {
+   "ar": "https://dubai.dubizzle.com/ar/new-projects/residential/",
+   "en": "https://dubai.dubizzle.com/new-projects/residential/"
+  }
+ },
+ "site": {
+  "id": 2,
+  "name": "dubai"
+ },
+ "slug": "/reportage-properties-developer/reportage-hills/",
+ "starting_price": 2590000,
+ "unit_type_categories": [
+  {
+   "ar": "وحدات تاون هاوس",
+   "en": "Townhouses"
+  }
+ ],
+ "video_url": null
+}

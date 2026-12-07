@@ -1,0 +1,159 @@
+{
+ "agency": "b3ec26b5-8d73-4b7a-89eb-4768dda2d2c8",
+ "agency_dbz_id": 300393,
+ "agency_logo": "https://dbz-images.dubizzle.com/profiles/property_agency/2026/03/17/2a693e0eeba0421db3a94e4a8a777482-.jpg?impolicy=agency",
+ "agency_name": "Lorana Properties",
+ "agency_slug": "lorana-properties-300393",
+ "agent_profile_url": "https://uae.dubizzle.com/property-agents/lorana-properties-191110/",
+ "bio": {
+  "ar": "I'm Mohammed Shafraz, a Dubai real estate professional passionate about helping people find the right property and turn opportunities into smart investments. From off-plan developments and secondary market properties to luxury and ultra-luxury residences, I offer personalised guidance tailored to every client's goals.With experience at Unique Properties and Range International Property Investment, along with a background as a Branch Manager in the financial sector, I combine real estate expertise with a strong understanding of finance and investment strategy.Whether you're buying your first home, selling a property, searching for an exclusive luxury residence, or building your investment portfolio, I provide end-to-end support from A to Z — with honest advice, market insight, and a commitment to your success.Your property journey deserves more than a transaction. It deserves the right guidance, the right strategy, and the right results.",
+  "en": "I'm Mohammed Shafraz, a Dubai real estate professional passionate about helping people find the right property and turn opportunities into smart investments. From off-plan developments and secondary market properties to luxury and ultra-luxury residences, I offer personalised guidance tailored to every client's goals.With experience at Unique Properties and Range International Property Investment, along with a background as a Branch Manager in the financial sector, I combine real estate expertise with a strong understanding of finance and investment strategy.Whether you're buying your first home, selling a property, searching for an exclusive luxury residence, or building your investment portfolio, I provide end-to-end support from A to Z — with honest advice, market insight, and a commitment to your success.Your property journey deserves more than a transaction. It deserves the right guidance, the right strategy, and the right results."
+ },
+ "bln": null,
+ "breadcrumbs": [
+  {
+   "title": "",
+   "url": "https://uae.dubizzle.com/",
+   "url_path": ""
+  },
+  {
+   "title": "Real Estate Agencies in UAE",
+   "url": "https://uae.dubizzle.com/property-agencies/",
+   "url_path": "/property-agencies/"
+  },
+  {
+   "title": "Lorana Properties",
+   "url": "https://uae.dubizzle.com/property-agencies/lorana-properties-300393/",
+   "url_path": "/property-agencies/lorana-properties-300393/"
+  },
+  {
+   "title": "Mohammed Shafraz Habeeb Mohammed",
+   "url": ""
+  }
+ ],
+ "brn": "74033",
+ "category_details": {
+  "property-for-rent/commercial": true,
+  "property-for-rent/residential": true,
+  "property-for-rent/short-term": false,
+  "property-for-rent/short-term-daily": false,
+  "property-for-sale/commercial": false,
+  "property-for-sale/land": false,
+  "property-for-sale/multiple-units": false,
+  "property-for-sale/residential": true
+ },
+ "created_at": "2026-03-24T15:57:46.138497Z",
+ "email": "shafraz.habeeb@loranaproperties.com",
+ "experience": 3,
+ "external_id": 2709440,
+ "fallback_number": null,
+ "id": 191110,
+ "is_emirati_agent": false,
+ "languages": [
+  {
+   "ar": "الإنجليزية",
+   "en": "English"
+  },
+  {
+   "ar": "الأردية / الهندية",
+   "en": "Urdu / Hindi"
+  },
+  {
+   "ar": "اللغة الماليالامية",
+   "en": "Malayalam"
+  },
+  {
+   "ar": "التاميلية",
+   "en": "Tamil"
+  },
+  {
+   "ar": "السنهالية",
+   "en": "Sinhalese"
+  }
+ ],
+ "license_numbers": [
+  {
+   "name": {
+    "ar": "رقم تسجيل الوسيط",
+    "en": "BRN"
+   },
+   "tooltip": {
+    "ar": "رقم تسجيل الوسيط مخصص للوكلاء العاملين في شركات عقارية مسجلة لدى هيئة تنظيم عقارات دبي",
+    "en": "The Broker Registration Number issued to agents working for RERA-registered brokerages in Dubai"
+   },
+   "value": "74033"
+  }
+ ],
+ "mobile_number": "+971504819476",
+ "name": {
+  "ar": "محمد شفراز حبيب محمد",
+  "en": "Mohammed Shafraz Habeeb Mohammed"
+ },
+ "phone_number": null,
+ "profile_completed": true,
+ "profile_pic": "https://dbz-images.dubizzle.com/profiles/agent_profile/2026/05/17/fa4808165b974ca6ab6a650b6be144e8-.jpg?impolicy=agent",
+ "properties": {
+  "checked": {
+   "label": "Checked",
+   "query": "(email:\"shafraz.habeeb@loranaproperties.com\") AND (verification_state:\"checked\")"
+  },
+  "total": {
+   "label": "Total",
+   "query": "email:shafraz.habeeb@loranaproperties.com"
+  },
+  "truchecked": {
+   "label": "Trucheck",
+   "query": "(email:\"shafraz.habeeb@loranaproperties.com\") AND (verification_state:\"truchecked\")"
+  }
+ },
+ "proxy_number": null,
+ "service_areas": [
+  {
+   "ar": "دبي",
+   "en": "Dubai"
+  },
+  {
+   "ar": "أبوظبي",
+   "en": "Abu Dhabi"
+  },
+  {
+   "ar": "الشارقة",
+   "en": "Sharjah"
+  },
+  {
+   "ar": "رأس الخيمة",
+   "en": "Ras Al Khaimah"
+  },
+  {
+   "ar": "عجمان",
+   "en": "Ajman"
+  }
+ ],
+ "slug": "lorana-properties-191110",
+ "social_media": [],
+ "specialities": [
+  {
+   "ar": "بيع العقارات السكنية",
+   "en": "Residential Sales"
+  },
+  {
+   "ar": "تأجير العقارات السكنية",
+   "en": "Residential Leasing"
+  },
+  {
+   "ar": "بيع العقارات التجارية",
+   "en": "Commercial Sales"
+  },
+  {
+   "ar": "تأجير العقارات التجارية",
+   "en": "Commercial Leasing"
+  },
+  {
+   "ar": "البيع على الخارطة",
+   "en": "Off-Plan Sales"
+  }
+ ],
+ "target_phone_number": null,
+ "updated_at": "2026-12-05T09:51:35.127355Z",
+ "whatsapp_number": "+971504819476"
+}

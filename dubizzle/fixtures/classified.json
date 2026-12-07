@@ -1,0 +1,679 @@
+{
+ "lister": {
+  "name": "Jawad Arif",
+  "photo_url": "https://dbz-images.dubizzle.com/images/2022/10/17/g57bt9x4buzj2-DUBIZZLE.jpeg?impolicy=up",
+  "auto_agent_id": null,
+  "agent_type": null,
+  "is_whatsapp_enabled": false,
+  "is_facebook_verified": true,
+  "id": "96b15ae9-cfac-4237-89df-4acb9074159f",
+  "joined_timestamp": 1423721027,
+  "last_name": "Arif",
+  "encrypted_user_id": "6KnxWWo6eov0_-p9UKUn4XuIYFaO_rNKa_WTZ81PWIk=",
+  "is_verified_business": false,
+  "is_verified_user": true,
+  "is_sms_enabled": true,
+  "first_name": "Jawad",
+  "initials": "JA",
+  "active_listings_count": 1,
+  "is_phone_number_verified": true,
+  "business": null,
+  "is_agent": false,
+  "is_email_verified": true,
+  "legacy_id": 6212959
+ },
+ "listing": {
+  "name": "Iphone 16 pro max 256 GB TRA",
+  "return_policy": {
+   "days": 14
+  },
+  "pre_discount_price": "0",
+  "photos": [
+   "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/6e3d7158daa448088bf831f0d5dccd69-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/b42ae2f783df49e19bcba9d7c2e89a10-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/607f9e7f3989414da203aeba4bdc56a2-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/7bfb8079807443848a7f8faf3916b607-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/a16e188bb2ad4027bf5cd89a1b8548c2-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/829c1fd9a70c459b9d5cde795f64d581-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/d02eb7c4d47b4cbeb5fb8330387d17c2-.jpg?impolicy=dpc",
+   "https://dbz-images.dubizzle.com/images/2026/11/27/cb9c4957a28547d4b2c7668f4be8dbe2-.jpg?impolicy=dpc"
+  ],
+  "is_featured": false,
+  "discount_percentage": "0",
+  "is_cotw_booked": false,
+  "price": {
+   "raw": "3000.00",
+   "formatted": "3,000",
+   "currency": "AED"
+  },
+  "hide_whatsapp_cta": false,
+  "car_trade_in_lead_enabled": false,
+  "object_id": "item:4:2:854:101107252",
+  "estimated_delivery_date": "2026-12-12T10:08:05.866167+00:00",
+  "listing_uuid": "e7f7d306-b2c6-462f-8e5b-145103e2fa5a",
+  "inspection_date": null,
+  "ai_chat_enabled": false,
+  "photos_combined": [
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/6e3d7158daa448088bf831f0d5dccd69-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/6e3d7158daa448088bf831f0d5dccd69-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/b42ae2f783df49e19bcba9d7c2e89a10-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/b42ae2f783df49e19bcba9d7c2e89a10-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/607f9e7f3989414da203aeba4bdc56a2-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/607f9e7f3989414da203aeba4bdc56a2-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/7bfb8079807443848a7f8faf3916b607-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/7bfb8079807443848a7f8faf3916b607-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/a16e188bb2ad4027bf5cd89a1b8548c2-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/a16e188bb2ad4027bf5cd89a1b8548c2-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/829c1fd9a70c459b9d5cde795f64d581-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/829c1fd9a70c459b9d5cde795f64d581-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/d02eb7c4d47b4cbeb5fb8330387d17c2-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/d02eb7c4d47b4cbeb5fb8330387d17c2-.jpg?impolicy=carousel"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2026/11/27/cb9c4957a28547d4b2c7668f4be8dbe2-.jpg?impolicy=dpc",
+    "micro": "https://dbz-images.dubizzle.com/images/2026/11/27/cb9c4957a28547d4b2c7668f4be8dbe2-.jpg?impolicy=carousel"
+   }
+  ],
+  "listing_id": 101107252,
+  "tracking": {
+   "neighbourhood": {
+    "id": 92,
+    "name": "Ras Al Khor"
+   },
+   "legacy_id": 101107252
+  },
+  "is_verified_business": false,
+  "is_promoted": true,
+  "is_verified_user": true,
+  "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+  "show_car_finance": false,
+  "car_finance_lead_enabled": false,
+  "personal_finance_lead_enabled": false,
+  "categories": [
+   {
+    "name": "Classifieds",
+    "legacy_id": 1,
+    "slug": "classified",
+    "full_slug": "classified",
+    "id": "1a2e22b4-0d2d-408a-a23c-672a28b24df8"
+   },
+   {
+    "name": "Mobile Phones & Tablets",
+    "legacy_id": 852,
+    "slug": "mobile-phones-pdas",
+    "full_slug": "classified/mobile-phones-pdas",
+    "id": "e4126e15-10c3-4f55-b6b8-973d50ecab09"
+   },
+   {
+    "name": "Mobile Phones",
+    "legacy_id": 853,
+    "slug": "mobile-phones",
+    "full_slug": "classified/mobile-phones-pdas/mobile-phones",
+    "id": "3cc34cec-08ea-45fa-8fa2-2acfbf8a91e0"
+   },
+   {
+    "name": "Apple",
+    "legacy_id": 854,
+    "slug": "apple-iphone",
+    "full_slug": "classified/mobile-phones-pdas/mobile-phones/apple-iphone",
+    "id": "7f98ddf1-3ff3-4a31-932d-866c88839aeb"
+   }
+  ],
+  "company": {
+   "name": null,
+   "logo": null,
+   "is_confidential": false,
+   "url": ""
+  },
+  "is_ai_paa": false,
+  "delivery_location_charges": [],
+  "encoded_object_id": "aXRlbTo0OjI6ODU0OjEwMTEwNzI1Mg==",
+  "breadcrumbs": [
+   {
+    "label": {
+     "en": "Classifieds",
+     "ar": "إعلانات مبوبة"
+    },
+    "path": "classified/"
+   },
+   {
+    "label": {
+     "en": "Mobile Phones & Tablets",
+     "ar": "هواتف محمولة وتابلت"
+    },
+    "path": "classified/mobile-phones-pdas/"
+   },
+   {
+    "label": {
+     "en": "Mobile Phones",
+     "ar": "هواتف محمولة"
+    },
+    "path": "classified/mobile-phones-pdas/mobile-phones/"
+   },
+   {
+    "label": {
+     "en": "Apple",
+     "ar": "ابل"
+    },
+    "path": "classified/mobile-phones-pdas/mobile-phones/apple-iphone/"
+   }
+  ],
+  "car_finance_calculator_enabled": false,
+  "stock_level": "out_of_stock",
+  "estimated_delivery_expires_in": {
+   "days": 0,
+   "hours": 6,
+   "minutes": 51,
+   "seconds": 54
+  },
+  "is_chat_enabled": true,
+  "location": {
+   "id": [
+    92,
+    199,
+    4
+   ],
+   "coordinates": {
+    "lng": "55.35276892",
+    "lat": "25.18408505"
+   },
+   "name": "Ras Al Khor, Dubai, UAE"
+  },
+  "uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+  "is_reserved": false,
+  "has_video_url": false,
+  "job_role": "",
+  "meta_description": null,
+  "is_remote_job": false,
+  "short_url": "https://dubizzle.com/s/D2GqOcI",
+  "is_cotd_booked": false,
+  "seller_account_type": "IN",
+  "is_coming_soon": false,
+  "posted_timestamp": 1796396373,
+  "personal_finance_calculator_enabled": false,
+  "delivery_location_slugs": [],
+  "inventory_type": "",
+  "content_type_id": 214,
+  "max_quantity": 0,
+  "is_export_car": false,
+  "long_description": null,
+  "action_urls": {
+   "inspection": "https://vas.dubizzle.com/inspection/",
+   "upgrade": "https://dubai.dubizzle.com/products/select/7f98ddf1-3ff3-4a31-932d-866c88839aeb/e7f7d306-b2c6-462f-8e5b-145103e2fa5a/",
+   "upgrade_urls": {
+    "web": "https://dubai.dubizzle.com/products/select/7f98ddf1-3ff3-4a31-932d-866c88839aeb/e7f7d306-b2c6-462f-8e5b-145103e2fa5a/",
+    "app": "https://dubai.dubizzle.com/products/select/7f98ddf1-3ff3-4a31-932d-866c88839aeb/e7f7d306-b2c6-462f-8e5b-145103e2fa5a/"
+   },
+   "car_report_url": null
+  },
+  "details": {
+   "rental_details": [],
+   "make_model_trim": [],
+   "requirements": [],
+   "secondary": [
+    {
+     "label": "Warranty",
+     "value": "No",
+     "slug": "warranty"
+    },
+    {
+     "label": "Memory (RAM)",
+     "value": "12 GB or more",
+     "slug": "memory_ram"
+    },
+    {
+     "label": "Condition",
+     "value": "Pre Owned",
+     "slug": "condition"
+    },
+    {
+     "label": "Version",
+     "value": "UAE",
+     "slug": "version"
+    },
+    {
+     "label": "Percentage of Battery Health",
+     "value": "Above 85%",
+     "slug": "percentage_of_battery_health"
+    },
+    {
+     "label": "Accompaniments",
+     "value": "Box, Charger",
+     "slug": "accompaniments"
+    },
+    {
+     "label": "Carrier Lock",
+     "value": "No",
+     "slug": "carrier_lock"
+    },
+    {
+     "label": "Screen Size",
+     "value": "5.5+ in",
+     "slug": "screen_size"
+    },
+    {
+     "label": "Camera resolution",
+     "value": "48",
+     "slug": "camera_resolution"
+    },
+    {
+     "label": "Battery Capacity",
+     "value": "96",
+     "slug": "battery_capacity"
+    }
+   ],
+   "primary": [
+    {
+     "label": "Age",
+     "value": "1 Year",
+     "slug": "age"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 16 Pro Max",
+     "slug": "model"
+    },
+    {
+     "label": "Color",
+     "value": "White Titanium",
+     "slug": "color"
+    },
+    {
+     "label": "Storage Capacity",
+     "value": "256 GB",
+     "slug": "storage_capacity"
+    }
+   ]
+  },
+  "show_car_finance_cta": false,
+  "is_editable": true,
+  "is_inspected_by_dubizzle": false,
+  "expired_timestamp": 1798397934,
+  "description": "Iphone 16 pro max \nOne Nano Sim &amp; Esim\n256 Storage \nWhite color \nLifetime Laminated and free of cost for replacement \nZero scratches \nSuper clean condition ",
+  "inspection_status": "not_available"
+ },
+ "ad_ops": {
+  "site": "dubai",
+  "site_cat_2": "mobile-phones-pdas",
+  "lister_id": 6212959,
+  "price_aed": "3000.00",
+  "site_cat_3": "mobile-phones",
+  "language": "en",
+  "CL_Listing": "CLMB",
+  "lang": "en",
+  "ad_unit": "classified mobile-phones-pdas mobile-phones apple-iphone",
+  "place_id": "92",
+  "page_type": "dpv",
+  "site_cat_1": "classified",
+  "image_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=dpc",
+  "price_band_aed": "3K-3.5K",
+  "loc": "UAE, Dubai, Ras Al Khor",
+  "site_cat_4": "apple-iphone",
+  "emirate": "dubai",
+  "CL_SubCat": 854
+ },
+ "vas": null,
+ "leads": {
+  "hide_public_profile": false,
+  "business_rating": null,
+  "chat": {
+   "conversation_id": "101107252:854",
+   "version": 1,
+   "users": {
+    "participants": [
+     "96b15ae9-cfac-4237-89df-4acb9074159f"
+    ]
+   },
+   "listing_metadata": {
+    "cL3Id": 853,
+    "categoryId": 854,
+    "neighbourhood": "Ras Al Khor",
+    "cL2Name": "mobile-phones-pdas",
+    "userId": 6212959,
+    "cL3Name": "mobile-phones",
+    "cL4Id": 854,
+    "cL4Name": "apple-iphone",
+    "adId": 101107252,
+    "cL2Id": 852,
+    "listerId": "96b15ae9-cfac-4237-89df-4acb9074159f",
+    "cityId": 2,
+    "imagesCount": 1,
+    "cL1Name": "classified",
+    "cL1Id": 1,
+    "itemContext": {
+     "promoted": true,
+     "highlighted": 0
+    }
+   },
+   "metadata": {
+    "listing_identifier": "aXRlbTo0OjI6ODU0OjEwMTEwNzI1Mg==",
+    "location": {
+     "ar": "رأس الخور, دبي, الإمارات",
+     "en": "Ras Al Khor, Dubai, UAE"
+    },
+    "title": {
+     "ar": "Iphone 16 pro max 256 GB TRA",
+     "en": "Iphone 16 pro max 256 GB TRA"
+    },
+    "lister_id": "96b15ae9-cfac-4237-89df-4acb9074159f",
+    "badges": {
+     "promoted": true,
+     "active": true,
+     "highlighted": false,
+     "verified": true
+    },
+    "listing_url": {
+     "ar": "https://dubai.dubizzle.com/ar/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+     "en": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/"
+    },
+    "price": 3000.0,
+    "date_created": 1796396373181,
+    "category_id": 854,
+    "image_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+    "is_verified_user": true,
+    "listing_uuid": "e7f7d306-b2c6-462f-8e5b-145103e2fa5a",
+    "is_premium": false
+   }
+  },
+  "user_rating": {
+   "rating": 4.7,
+   "reviews_count": 10
+  },
+  "review_possible": true,
+  "viewed_at": null,
+  "is_phone_number_available": true
+ },
+ "variation_options": [
+  {
+   "attribute": {
+    "name_en": "Model",
+    "name_ar": "الموديل",
+    "dbz_id": 160,
+    "slug": "model",
+    "id": "633e621c9368431d9f3c3771c473c6ed",
+    "ordering": 2
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "iPhone 16 Pro Max",
+      "name_ar": "آيفون 16 برو ماكس",
+      "dbz_id": 18119,
+      "slug": "iphone-16-pro-max",
+      "id": "7cd2be0a05eb4a2595ff1016e7d5edce",
+      "ordering": 33
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "name_en": "Color",
+    "name_ar": "اللون",
+    "dbz_id": 15149,
+    "slug": "color",
+    "id": "66db7b180cca43fbb6f873b9a2b21205",
+    "ordering": 3
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "White Titanium",
+      "name_ar": "التيتانيوم أبيض",
+      "dbz_id": 38528,
+      "slug": "white-titanium",
+      "id": "1ef99d427bee4196aee8b95664b0023b",
+      "ordering": 0
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "name_en": "Storage Capacity",
+    "name_ar": "سعة التخزين",
+    "dbz_id": 359,
+    "slug": "storage_capacity",
+    "id": "c2c67a0ed8ea4f4ea006cb93d4967958",
+    "ordering": 4
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "256 GB",
+      "name_ar": "256 غيغابايت",
+      "dbz_id": 8489,
+      "slug": "256-gb",
+      "id": "8ed25a1f0818465c8bffeb2b0e15e97c",
+      "ordering": 3
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "name_en": "Warranty",
+    "name_ar": "ضمان",
+    "dbz_id": 67,
+    "slug": "warranty",
+    "id": "82868d66dc0a487e95230fde086a9d3f",
+    "ordering": 5
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "No",
+      "name_ar": "لا",
+      "dbz_id": 738,
+      "slug": "no",
+      "id": "71c5b5933ab941b8a72de79d6b07fed7",
+      "ordering": 2
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "name_en": "Memory (RAM)",
+    "name_ar": "الذاكرة (رام)",
+    "dbz_id": 187,
+    "slug": "memory_ram",
+    "id": "37190fcbdc584c46b776a2b0ddf872c6",
+    "ordering": 7
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "12 GB or more",
+      "name_ar": "12 غيغابايت أو أكثر",
+      "dbz_id": 8493,
+      "slug": "12-gb-or-more",
+      "id": "b7f0f443c9184b828d82aaf61aac490e",
+      "ordering": 6
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "name_en": "Version",
+    "name_ar": "إصدار",
+    "dbz_id": 354,
+    "slug": "version",
+    "id": "c402af68e2b54187a47965a4ee9ed03b",
+    "ordering": 9
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "UAE",
+      "name_ar": "الإمارات العربية المتحدة",
+      "dbz_id": 8468,
+      "slug": "uae",
+      "id": "02a433d252664ddb9bcae23e0a580124",
+      "ordering": 1
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "name_en": "Carrier Lock",
+    "name_ar": "قفل شريحة الجوال",
+    "dbz_id": 356,
+    "slug": "carrier_lock",
+    "id": "b2bb06cd21a94758a6bfdf991bcfaa0e",
+    "ordering": 14
+   },
+   "options": [
+    {
+     "variant": {
+      "name": "Iphone 16 pro max 256 GB TRA",
+      "photo_url": "https://dbz-images.dubizzle.com/images/2026/11/27/894090a03b264dfaac5b7f3474b4ad01-.jpg?impolicy=lpc",
+      "max_quantity": 0,
+      "listing_uuid": "e7f7d306b2c6462f8e5b145103e2fa5a",
+      "listing_id": 101107252,
+      "pre_discount_price": "0",
+      "discount_percentage": "0",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/apple-iphone/2026/11/27/iphone-16-pro-max-256-gb-tra-2-173---e7f7d306b2c6462f8e5b145103e2fa5a/",
+      "price": {
+       "raw": "3000.00",
+       "formatted": "3,000",
+       "currency": "AED"
+      },
+      "short_url": "https://dubizzle.com/s/D2GqOcI",
+      "stock_level": "out_of_stock"
+     },
+     "tag": {
+      "name_en": "No",
+      "name_ar": "لا",
+      "dbz_id": 8478,
+      "slug": "no",
+      "id": "20935aaa128a47fabcadbe87b14381b5",
+      "ordering": 1
+     }
+    }
+   ]
+  }
+ ]
+}

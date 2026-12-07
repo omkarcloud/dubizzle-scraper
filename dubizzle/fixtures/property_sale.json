@@ -1,0 +1,856 @@
+{
+ "absolute_url": {
+  "ar": "https://dubai.dubizzle.com/ar/property-for-sale/residential/apartment/2026/11/23/brand-new-best-address-in-difc-burj-kha-2-130269/",
+  "en": "https://dubai.dubizzle.com/property-for-sale/residential/apartment/2026/11/23/brand-new-best-address-in-difc-burj-kha-2-130269/"
+ },
+ "ad_ops": {
+  "ad_unit": "property-for-sale residential apartment",
+  "agency": "Elite Property DXB",
+  "agent_id": 301603,
+  "bedrooms": 1,
+  "beds": 1,
+  "developer": "H&H Development",
+  "emirate": "dubai",
+  "image_url": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/f95874ed91ed4e25b2e6e8f6ce7cc76b-.jpg?impolicy=dpv",
+  "lang": "en",
+  "language": "en",
+  "lister_id": null,
+  "loc": "UAE,Dubai,DIFC,Eden House Za'abeel",
+  "page_type": "dpv",
+  "place_id": "3,199,59,71690",
+  "price_aed": 4847580.0,
+  "price_band_aed": "4M-5M",
+  "site": "dubai",
+  "site_cat_1": "property-for-sale",
+  "site_cat_2": "residential",
+  "site_cat_3": "apartment"
+ },
+ "agency": {
+  "address": {
+   "ar": "دبي",
+   "en": "Dubai"
+  },
+  "adm_licence_no": "",
+  "dbz_id": 301603,
+  "ded_licence_no": "1606353",
+  "email": null,
+  "exclude_prypco": false,
+  "is_short_term_migrated_to_profolio": null,
+  "logo": "https://dbz-images.dubizzle.com/profiles/property_agency/2026/11/13/745b62f535b142079edd00a0e4571c4f-.jpg?impolicy=agency",
+  "name": "Elite Property DXB",
+  "rera_registration_no": "60360",
+  "short_term_licence_no": "",
+  "slug": "elite-sovereign-real-estate-301603"
+ },
+ "agent_name": "Jake Jones",
+ "agent_profile": {
+  "agency": "6beaa99e-4c3b-40e1-8277-3c0aac02da57",
+  "agency_dbz_id": 301603,
+  "agency_logo": "https://dbz-images.dubizzle.com/profiles/property_agency/2026/11/13/745b62f535b142079edd00a0e4571c4f-.jpg?impolicy=agency",
+  "agency_name": "Elite Property DXB",
+  "agency_slug": "elite-sovereign-real-estate-301603",
+  "agent_profile_url": "https://uae.dubizzle.com/property-agents/jake-jones-5346/",
+  "bio": {
+   "ar": "Award-winning founder & CEO based in Dubai with a demonstrated track record of AED 3 Billion + in successful transactions in the UAE real estate market over the past 10 years. Highly skilled in negotiation, sales, real estate projects (luxury, retail, commercial and residential) and investment. British sales professional with a BA (Hons) degree focused in International Business and Business Management.",
+   "en": "Award-winning founder & CEO based in Dubai with a demonstrated track record of AED 3 Billion + in successful transactions in the UAE real estate market over the past 10 years. Highly skilled in negotiation, sales, real estate projects (luxury, retail, commercial and residential) and investment. British sales professional with a BA (Hons) degree focused in International Business and Business Management."
+  },
+  "bln": null,
+  "breadcrumbs": [
+   {
+    "title": "",
+    "url": "https://uae.dubizzle.com/",
+    "url_path": ""
+   },
+   {
+    "title": "Real Estate Agencies in UAE",
+    "url": "https://uae.dubizzle.com/property-agencies/",
+    "url_path": "/property-agencies/"
+   },
+   {
+    "title": "Elite Property DXB",
+    "url": "https://uae.dubizzle.com/property-agencies/elite-sovereign-real-estate-301603/",
+    "url_path": "/property-agencies/elite-sovereign-real-estate-301603/"
+   },
+   {
+    "title": "Jake Jones",
+    "url": ""
+   }
+  ],
+  "brn": "37157",
+  "category_details": null,
+  "created_at": "2023-06-08T14:27:02.040619Z",
+  "email": "jake@elitepropertydxb.com",
+  "experience": 14,
+  "external_id": 1105329,
+  "fallback_number": null,
+  "id": 5346,
+  "is_emirati_agent": false,
+  "languages": [
+   {
+    "ar": "الإنجليزية",
+    "en": "English"
+   }
+  ],
+  "license_numbers": [
+   {
+    "name": {
+     "ar": "رقم تسجيل الوسيط",
+     "en": "BRN"
+    },
+    "tooltip": {
+     "ar": "رقم تسجيل الوسيط مخصص للوكلاء العاملين في شركات عقارية مسجلة لدى هيئة تنظيم عقارات دبي",
+     "en": "The Broker Registration Number issued to agents working for RERA-registered brokerages in Dubai"
+    },
+    "value": "37157"
+   }
+  ],
+  "mobile_number": "+971565055043",
+  "name": {
+   "ar": "Jake Jones",
+   "en": "Jake Jones"
+  },
+  "phone_number": "+97147701087",
+  "profile_completed": true,
+  "profile_pic": "https://dbz-images.dubizzle.com/profiles/agent_profile/2026/11/18/9eaee2d486e0431bb618449ec6ddccd3-.jpg?impolicy=agent",
+  "properties": {
+   "checked": {
+    "label": "Checked",
+    "query": "(email:\"jake@elitepropertydxb.com\") AND (verification_state:\"checked\")"
+   },
+   "total": {
+    "label": "Total",
+    "query": "email:jake@elitepropertydxb.com"
+   },
+   "truchecked": {
+    "label": "Trucheck",
+    "query": "(email:\"jake@elitepropertydxb.com\") AND (verification_state:\"truchecked\")"
+   }
+  },
+  "proxy_number": null,
+  "service_areas": [
+   {
+    "ar": "دبي",
+    "en": "Dubai"
+   },
+   {
+    "ar": "أبوظبي",
+    "en": "Abu Dhabi"
+   }
+  ],
+  "slug": "jake-jones-5346",
+  "social_media": [],
+  "specialities": [
+   {
+    "ar": "بيع العقارات السكنية",
+    "en": "Residential Sales"
+   },
+   {
+    "ar": "تأجير العقارات السكنية",
+    "en": "Residential Leasing"
+   },
+   {
+    "ar": "البيع على الخارطة",
+    "en": "Off-Plan Sales"
+   },
+   {
+    "ar": "بيع العقارات التجارية",
+    "en": "Commercial Sales"
+   },
+   {
+    "ar": "تأجير العقارات التجارية",
+    "en": "Commercial Leasing"
+   }
+  ],
+  "target_phone_number": null,
+  "updated_at": "2026-12-05T05:29:35.019809Z",
+  "whatsapp_number": "+971565055043"
+ },
+ "amenities": [
+  {
+   "id": 629,
+   "name": {
+    "ar": "خدمة الناطور",
+    "en": "Concierge Service"
+   }
+  },
+  {
+   "id": 620,
+   "name": {
+    "ar": "شرفة",
+    "en": "Balcony"
+   }
+  },
+  {
+   "id": 623,
+   "name": {
+    "ar": "نادي رياضي خاص",
+    "en": "Private Gym"
+   }
+  },
+  {
+   "id": 625,
+   "name": {
+    "ar": "حمام سباحة مشترك",
+    "en": "Shared Pool"
+   }
+  },
+  {
+   "id": 628,
+   "name": {
+    "ar": "أمن",
+    "en": "Security"
+   }
+  }
+ ],
+ "badges": [],
+ "bathrooms": 2,
+ "bedrooms": 1,
+ "breadcrumbs": [
+  {
+   "": "https://dubai.dubizzle.com/"
+  },
+  {
+   "Apartments for sale in دبي": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-sale/residential/apartment/"
+  },
+  {
+   "DIFC": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-sale/residential/apartment/in/difc/59/"
+  },
+  {
+   "Eden House Za'abeel": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-sale/residential/apartment/in/eden-house-zaabeel/71690/"
+  },
+  {
+   "EPS-O-1811": ""
+  }
+ ],
+ "building": null,
+ "categories": [
+  {
+   "id": 31,
+   "name": {
+    "ar": "شقة للبيع",
+    "en": "Apartment"
+   },
+   "slug": "apartment"
+  },
+  {
+   "id": 1742,
+   "name": {
+    "ar": "سكني للبيع",
+    "en": "Residential"
+   },
+   "slug": "residential"
+  },
+  {
+   "id": 2,
+   "name": {
+    "ar": "عقار للبيع",
+    "en": "Property for Sale"
+   },
+   "slug": "property-for-sale"
+  }
+ ],
+ "category_id": 31,
+ "chat_enabled": false,
+ "completion_status": "off_plan",
+ "coordinates": {
+  "lat": 25.212190210652,
+  "lng": 55.283761707094
+ },
+ "country_site_id": 4,
+ "description": {
+  "ar": "We are pleased to offer for sale this 1-bedroom apartment located at Eden House Za’abeel in DIFC.<br><br>Reference number: EPS-O-1811<br><br>Property Details:<br><br>• 1 Bedroom<br>• 2 Bathroom<br>• BUA 1194 sqft<br>• Kitchen Equipped<br>• 1 Parking<br>• Balcony<br><br>Amenities:<br><br>• Indoor swimming pool<br>• Outdoor swimming pool<br>• Fitness centre gym<br>• Private movement studio<br>• Wellness suite spa<br>• Sauna & steam rooms<br>• Children’s playroom<br>• Residents’ lounge area<br>• Multiple landscaped courtyards<br>• Business suite meeting rooms<br>• Café & retail venues<br>• 24/7 concierge valet<br><br>Eden House Za’abeel by H&H offers wellness‑centric, boutique living in Za’abeel adjacent to DIFC. Enjoy indoor/outdoor pools, spa suite, fitness studio, lounges and landscaped courtyards. A refined sanctuary with bespoke amenities, exquisite design, and full concierge services at Dubai’s vibrant core.<br><br>Contact Driss for further details.",
+  "en": "We are pleased to offer for sale this 1-bedroom apartment located at Eden House Za’abeel in DIFC.<br><br>Reference number: EPS-O-1811<br><br>Property Details:<br><br>• 1 Bedroom<br>• 2 Bathroom<br>• BUA 1194 sqft<br>• Kitchen Equipped<br>• 1 Parking<br>• Balcony<br><br>Amenities:<br><br>• Indoor swimming pool<br>• Outdoor swimming pool<br>• Fitness centre gym<br>• Private movement studio<br>• Wellness suite spa<br>• Sauna & steam rooms<br>• Children’s playroom<br>• Residents’ lounge area<br>• Multiple landscaped courtyards<br>• Business suite meeting rooms<br>• Café & retail venues<br>• 24/7 concierge valet<br><br>Eden House Za’abeel by H&H offers wellness‑centric, boutique living in Za’abeel adjacent to DIFC. Enjoy indoor/outdoor pools, spa suite, fitness studio, lounges and landscaped courtyards. A refined sanctuary with bespoke amenities, exquisite design, and full concierge services at Dubai’s vibrant core.<br><br>Contact Driss for further details."
+ },
+ "dubailand_listing_validation_url": null,
+ "email": "jake@elitepropertydxb.com",
+ "encoded_object_id": "aXRlbTo0OjI6MzE6MTgzNDM2MDg=",
+ "external_id": 17292487,
+ "featured_listing": false,
+ "feed_id": null,
+ "has_dld_history": false,
+ "has_email": true,
+ "has_project_whatsapp": false,
+ "has_sms_number": true,
+ "has_whatsapp_number": true,
+ "is_cfm741205": false,
+ "is_duplicated": false,
+ "is_premium_ad": false,
+ "is_price_hidden": false,
+ "is_tern_eligible": false,
+ "is_verified": false,
+ "leads": {},
+ "listed_by": {
+  "id": "AG",
+  "name": {
+   "ar": "الوسيط",
+   "en": "Agent"
+  }
+ },
+ "listing_id": 18343608,
+ "location_path": [
+  {
+   "id": 3,
+   "name": {
+    "ar": "الإمارات",
+    "en": "UAE"
+   }
+  },
+  {
+   "id": 199,
+   "name": {
+    "ar": "دبي",
+    "en": "Dubai"
+   }
+  },
+  {
+   "id": 59,
+   "name": {
+    "ar": "مركز دبي المالي العالمي",
+    "en": "DIFC"
+   }
+  },
+  {
+   "id": 71690,
+   "name": {
+    "ar": "إيدين هاوس زعبيل",
+    "en": "Eden House Za'abeel"
+   }
+  }
+ ],
+ "mortgage_calculator": "default",
+ "mortgage_calculator_url": null,
+ "name": {
+  "ar": "BRAND NEW, BEST ADDRESS IN DIFC, BURJ KHALIFA VIEW",
+  "en": "BRAND NEW, BEST ADDRESS IN DIFC, BURJ KHALIFA VIEW"
+ },
+ "new_project_info": {
+  "absolute_url": {
+   "ar": "https://dubai.dubizzle.com/ar/new-projects/hh-development/eden-house-zaabeel/",
+   "en": "https://dubai.dubizzle.com/new-projects/hh-development/eden-house-zaabeel/"
+  },
+  "categories_v2": [
+   {
+    "ids": [
+     31,
+     1742,
+     2
+    ],
+    "name": {
+     "ar": [
+      "شقة للبيع",
+      "سكني للبيع",
+      "عقار للبيع"
+     ],
+     "en": [
+      "Apartment",
+      "Residential",
+      "Property for Sale"
+     ]
+    },
+    "slug": [
+     "apartment",
+     "residential",
+     "property-for-sale"
+    ],
+    "slug_paths": [
+     "property-for-sale/residential/apartment",
+     "property-for-sale/residential",
+     "property-for-sale"
+    ]
+   }
+  ],
+  "child_status_breakdown": null,
+  "completion_percentage": 0,
+  "description": {
+   "ar": "<p>في برج إيدن هاوس زعبيل، ستتمكن من عيش حياة المدينة التي طالما كنت تتمناها بعد الانتهاء من تشييده في مركز دبي المالي العالمي. ستوفر شركة أتش آند أتش للتطوير ما مجموعه 242 شقة من غرفة وغرفت وثلاث غرف نوم في هذا البرج الجديد.</p><p>يقع البرج على بُعد 10 أمتار على الأقل من أقرب مبنى مجاور له، مما يوفر إطلالات مفتوحة وإحساساً نادراً بالمزيد من المساحة. إضافة إلى ذلك، سيضم البرج مساحات مشتركة مصممة للعناية بالصحة والتواصل الاجتماعي.</p>",
+   "en": "<p>Eden House Za’abeel by H&amp;H Development is a distinguished residential tower that redefines city living with its innovative ‘vertical community’ concept. Nestled near DIFC and Za’abeel, this striking development offers a peaceful urban retreat surrounded by greenery and multi-level communal spaces designed for wellness and connection. The outdoor areas, envisioned by renowned landscape architect Vladimir Djurovic, create a serene environment for relaxation and social interaction.</p><p>The tower features 242 luxurious residences, including 1, 2, and 3-bedroom apartments with diverse layouts tailored for professionals, couples and families seeking elegant living in a prime Dubai location. Designed with privacy in mind, the building is positioned at least 10 meters from its closest neighbour, offering open views and a rare sense of space within the city. The tower offers sweeping skyline views and refined finishes that set a new benchmark for urban sophistication.</p>"
+  },
+  "developer": {
+   "absolute_url": {
+    "ar": "https://dubai.dubizzle.com/ar/new-projects/developer/hh-development/",
+    "en": "https://dubai.dubizzle.com/new-projects/developer/hh-development/"
+   },
+   "address": {
+    "ar": "دبي",
+    "en": "Dubai"
+   },
+   "description": {
+    "ar": null,
+    "en": "H&H Development is a Dubai based real estate development company, established in 2007. H&H offers a wide range of real estate related services, stretching from development into property management & leasing, facility management, procurement of furnishings and fittings and interior design."
+   },
+   "external_id": 899,
+   "id": 65,
+   "logo": {
+    "main": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/dd0660f7711b46cd8f9f402f2625a425-.png?impolicy=agency",
+    "main_retina": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/dd0660f7711b46cd8f9f402f2625a425-.png?impolicy=agency",
+    "micro": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/dd0660f7711b46cd8f9f402f2625a425-.png?impolicy=agency",
+    "micro_retina": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/dd0660f7711b46cd8f9f402f2625a425-.png?impolicy=agency",
+    "thumb": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/dd0660f7711b46cd8f9f402f2625a425-.png?impolicy=agency",
+    "thumb_retina": "https://dbz-images.dubizzle.com/profiles/developer_agency/2024/09/23/dd0660f7711b46cd8f9f402f2625a425-.png?impolicy=agency"
+   },
+   "name": {
+    "ar": "إتش آند إتش للاستثمار والتطوير",
+    "en": "H&H Development"
+   },
+   "slug": "hh-development-65"
+  },
+  "downpayment": {
+   "filter": [
+    100
+   ],
+   "value": 10
+  },
+  "handover_date": "Q4 2028",
+  "has_agency_lead_whatsapp": false,
+  "has_cpl_whatsapp": true,
+  "images": [
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/80b21d2841324fe7b4f0ed111ea27be8-.webp?impolicy=dpv",
+    "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/80b21d2841324fe7b4f0ed111ea27be8-.webp?impolicy=dpv",
+    "micro": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/80b21d2841324fe7b4f0ed111ea27be8-.webp?impolicy=carousel",
+    "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/80b21d2841324fe7b4f0ed111ea27be8-.webp?impolicy=carousel",
+    "thumb": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/80b21d2841324fe7b4f0ed111ea27be8-.webp?impolicy=lpv",
+    "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/80b21d2841324fe7b4f0ed111ea27be8-.webp?impolicy=lpv",
+    "title": "Cover Image"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/d6ed3ae372da4aef8d2228d77896da2f-.webp?impolicy=dpv",
+    "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/d6ed3ae372da4aef8d2228d77896da2f-.webp?impolicy=dpv",
+    "micro": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/d6ed3ae372da4aef8d2228d77896da2f-.webp?impolicy=carousel",
+    "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/d6ed3ae372da4aef8d2228d77896da2f-.webp?impolicy=carousel",
+    "thumb": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/d6ed3ae372da4aef8d2228d77896da2f-.webp?impolicy=lpv",
+    "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/d6ed3ae372da4aef8d2228d77896da2f-.webp?impolicy=lpv",
+    "title": "Marketing Image 1"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/0d7c34306e99466a8ecafe20f44d52f8-.webp?impolicy=dpv",
+    "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/0d7c34306e99466a8ecafe20f44d52f8-.webp?impolicy=dpv",
+    "micro": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/0d7c34306e99466a8ecafe20f44d52f8-.webp?impolicy=carousel",
+    "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/0d7c34306e99466a8ecafe20f44d52f8-.webp?impolicy=carousel",
+    "thumb": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/0d7c34306e99466a8ecafe20f44d52f8-.webp?impolicy=lpv",
+    "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/0d7c34306e99466a8ecafe20f44d52f8-.webp?impolicy=lpv",
+    "title": "Marketing Image 2"
+   },
+   {
+    "main": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/19314d14a6e240018342161a62fd9076-.webp?impolicy=dpv",
+    "main_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/19314d14a6e240018342161a62fd9076-.webp?impolicy=dpv",
+    "micro": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/19314d14a6e240018342161a62fd9076-.webp?impolicy=carousel",
+    "micro_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/19314d14a6e240018342161a62fd9076-.webp?impolicy=carousel",
+    "thumb": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/19314d14a6e240018342161a62fd9076-.webp?impolicy=lpv",
+    "thumb_retina": "https://dbz-images.dubizzle.com/images/2025/06/30/c835f254-70fd-4e36-a69b-90eeddeaa572/19314d14a6e240018342161a62fd9076-.webp?impolicy=lpv",
+    "title": "Marketing Image 3"
+   }
+  ],
+  "is_master_project": false,
+  "location": {
+   "id": 71690,
+   "meta_location": {
+    "ar": "مركز دبي المالي العالمي",
+    "en": "DIFC"
+   },
+   "name": {
+    "ar": "إيدين هاوس زعبيل",
+    "en": "Eden House Za'abeel"
+   },
+   "path": {
+    "ar": "مركز دبي المالي العالمي, دبي",
+    "en": "DIFC, Dubai"
+   },
+   "uuid": "2aac2643b5884fb5a2291bb65f6466b2"
+  },
+  "location_path": [
+   {
+    "id": 199,
+    "name": {
+     "ar": "دبي",
+     "en": "Dubai"
+    },
+    "type": "emirate"
+   },
+   {
+    "id": 59,
+    "name": {
+     "ar": "مركز دبي المالي العالمي",
+     "en": "DIFC"
+    },
+    "type": "neighbourhood"
+   },
+   {
+    "id": 71690,
+    "name": {
+     "ar": "إيدين هاوس زعبيل",
+     "en": "Eden House Za'abeel"
+    },
+    "type": "neighbourhood"
+   }
+  ],
+  "name": {
+   "ar": "إيدن هاوس زعبيل",
+   "en": "Eden House Za'abeel"
+  },
+  "payment_plan_breakdown": {
+   "id": "down_payment",
+   "is_with_multiple_payment_plan": false,
+   "label": {
+    "ar": "دفعة مقدمة",
+    "en": "Down payment"
+   },
+   "tooltip": [
+    {
+     "label": {
+      "ar": "دفعة مقدمة",
+      "en": "Down payment"
+     },
+     "value": {
+      "ar": 10,
+      "en": 10
+     }
+    },
+    {
+     "label": {
+      "ar": "أثناء البناء",
+      "en": "During construction"
+     },
+     "value": {
+      "ar": 40,
+      "en": 40
+     }
+    },
+    {
+     "label": {
+      "ar": "عند التسليم",
+      "en": "On handover"
+     },
+     "value": {
+      "ar": 50,
+      "en": 50
+     }
+    }
+   ],
+   "tooltip_type": "list",
+   "value": {
+    "ar": 10,
+    "en": 10
+   }
+  },
+  "project_id": 2815,
+  "project_status": {
+   "ar": "قيد الإنشاء",
+   "en": "Under Construction",
+   "filter": "uc"
+  },
+  "project_url": "https://dubai.dubizzle.com/new-projects/hh-development/eden-house-zaabeel/",
+  "site": {
+   "id": 2,
+   "name": "dubai"
+  },
+  "slug": "/hh-development/eden-house-zaabeel/",
+  "starting_price": 4700000,
+  "unit_type_categories": [
+   {
+    "ar": "شقق",
+    "en": "Apartments"
+   }
+  ]
+ },
+ "offplan_project_info": null,
+ "payment_frequency": null,
+ "phone_number": "+971565055043",
+ "photos": [
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/f95874ed91ed4e25b2e6e8f6ce7cc76b-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/f95874ed91ed4e25b2e6e8f6ce7cc76b-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/2343f018eb234053be0af35c69d99111-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/2343f018eb234053be0af35c69d99111-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/91d4b5b07df44677847690606e967e11-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/91d4b5b07df44677847690606e967e11-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/693e94a136ac416cb563c63e9c82bad7-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/693e94a136ac416cb563c63e9c82bad7-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/c9a09094999348919c8e2b39608ce000-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/c9a09094999348919c8e2b39608ce000-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/6b3b3766ff954b7cadc5a1382ee37f39-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/6b3b3766ff954b7cadc5a1382ee37f39-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/40a8aaec0d3642c3a20eb061d1c47935-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/40a8aaec0d3642c3a20eb061d1c47935-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/69f627a44c9a443e9e8a460fa75ef70e-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/69f627a44c9a443e9e8a460fa75ef70e-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/2ccb2c6684d242029c09f59fe4069501-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/24/63c6a0e3-deea-4a80-8eeb-e2890508851f/2ccb2c6684d242029c09f59fe4069501-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/3cca742f43f84d15adad218761f4c0df-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/3cca742f43f84d15adad218761f4c0df-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/f16466cc09df47ff8a97eea099df5be5-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/11/23/f21f4088-c3a7-4d81-a6eb-50aad514e540/f16466cc09df47ff8a97eea099df5be5-.jpg?impolicy=carousel"
+  }
+ ],
+ "plot_area": null,
+ "posted_by": null,
+ "posted_on": "1795427264",
+ "price": 4847580,
+ "price_drop": null,
+ "promoted": false,
+ "property_availability_status": "Unknown",
+ "property_info": [
+  {
+   "id": "property_type",
+   "label": {
+    "ar": "نوع",
+    "en": "Type"
+   },
+   "value": {
+    "ar": "شقة",
+    "en": "Apartment"
+   }
+  },
+  {
+   "id": "purpose",
+   "label": {
+    "ar": "الغرض من البحث",
+    "en": "Purpose"
+   },
+   "value": {
+    "ar": "للبيع",
+    "en": "Sale"
+   }
+  },
+  {
+   "id": "furnished",
+   "label": {
+    "ar": "مفروشة/ غير مفروشة",
+    "en": "Furnishing"
+   },
+   "value": {
+    "ar": "غير مفروشة",
+    "en": "Unfurnished"
+   }
+  },
+  {
+   "id": "updated_at",
+   "label": {
+    "ar": "محدث",
+    "en": "Updated"
+   },
+   "value": {
+    "ar": "1796464209",
+    "en": "1796464209"
+   }
+  },
+  {
+   "id": "completion_status",
+   "label": {
+    "ar": "حالة العقار",
+    "en": "Completion Status"
+   },
+   "value": {
+    "ar": "قيد الإنشاء",
+    "en": "Off-Plan"
+   }
+  },
+  {
+   "id": "payment_plan",
+   "label": {
+    "ar": "خطة الدفع",
+    "en": "Payment Plan"
+   },
+   "tooltip": {
+    "footer_list": [],
+    "list": [
+     {
+      "label": {
+       "ar": "دفعة مقدمة",
+       "en": "Down payment"
+      },
+      "value": {
+       "ar": "10%",
+       "en": "10%"
+      }
+     },
+     {
+      "label": {
+       "ar": "أثناء البناء",
+       "en": "During construction"
+      },
+      "value": {
+       "ar": "40%",
+       "en": "40%"
+      }
+     },
+     {
+      "label": {
+       "ar": "عند التسليم",
+       "en": "On handover"
+      },
+      "value": {
+       "ar": "50%",
+       "en": "50%"
+      }
+     }
+    ],
+    "title": {
+     "ar": "تفاصيل خطة الدفع",
+     "en": "Payment Plan Breakdown"
+    }
+   },
+   "tooltip_type": "list",
+   "value": {
+    "ar": "50/50",
+    "en": "50/50"
+   }
+  },
+  {
+   "id": "handover_date",
+   "label": {
+    "ar": "التسليم",
+    "en": "Handover"
+   },
+   "value": {
+    "ar": "Q4 2028",
+    "en": "Q4 2028"
+   }
+  },
+  {
+   "id": "project_developer_name",
+   "label": {
+    "ar": "المطوّر العقاري",
+    "en": "Developer"
+   },
+   "value": {
+    "ar": "إتش آند إتش للاستثمار والتطوير",
+    "en": "H&H Development"
+   }
+  }
+ ],
+ "property_reference": "EPS-O-1811",
+ "rent_is_paid": null,
+ "rera_details": [
+  {
+   "id": "rera_registration_number",
+   "label": {
+    "ar": "ريرا",
+    "en": "RERA"
+   },
+   "tooltip": {
+    "ar": "رقم الترخيص الصادر عن مؤسسة التنظيم العقاري في دبي",
+    "en": "The licence number issued by Dubai's Real Estate Regulatory Agency",
+    "title": {
+     "ar": "ريرا",
+     "en": "RERA"
+    }
+   },
+   "tooltip_type": "text",
+   "value": {
+    "ar": "60360",
+    "en": "60360"
+   }
+  },
+  {
+   "id": "property_reference",
+   "label": {
+    "ar": "الرقم المرجعي",
+    "en": "Reference ID"
+   },
+   "value": {
+    "ar": "EPS-O-1811",
+    "en": "EPS-O-1811"
+   }
+  },
+  {
+   "id": "brn",
+   "label": {
+    "ar": "BRN (DLD)",
+    "en": "BRN (DLD)"
+   },
+   "tooltip": {
+    "ar": "رقم تسجيل الوسيط مخصص للوكلاء العاملين في شركات عقارية مسجلة لدى هيئة تنظيم عقارات دبي",
+    "en": "The Broker Registration Number issued to agents working for RERA-registered brokerages in Dubai",
+    "title": {
+     "ar": "BRN (DLD)",
+     "en": "BRN (DLD)"
+    }
+   },
+   "tooltip_type": "text",
+   "value": {
+    "ar": "37157",
+    "en": "37157"
+   }
+  }
+ ],
+ "room_type": null,
+ "sale_type": null,
+ "sale_type_2": null,
+ "section_slug": "property-for-sale",
+ "short_url": "https://dubizzle.com/s/DaBOyAe",
+ "short_url_v2": "https://www.dubizzle.com/t/IK1i1P",
+ "show_agency_type_badge": {
+  "id": "AG",
+  "name": {
+   "ar": "الوسيط",
+   "en": "Agent"
+  },
+  "value": false
+ },
+ "site_id": 2,
+ "size": 1194,
+ "summary": [
+  {
+   "id": "bedrooms",
+   "label": {
+    "ar": "غرف النوم",
+    "en": "Bedrooms"
+   },
+   "value": {
+    "ar": 1,
+    "en": 1
+   }
+  },
+  {
+   "id": "bathrooms",
+   "label": {
+    "ar": "الحمامات",
+    "en": "Bathrooms"
+   },
+   "value": {
+    "ar": 2,
+    "en": 2
+   }
+  },
+  {
+   "id": "size",
+   "label": {
+    "ar": "حجم",
+    "en": "Size"
+   },
+   "value": {
+    "ar": 1194.0,
+    "en": 1194.0
+   }
+  }
+ ],
+ "tour_url": "",
+ "unique_key": "item:4:2:31:18343608",
+ "upgrade_url": null,
+ "uuid": "c4e624b7-0267-44cc-8a26-037d2f942472",
+ "verification_state": "unverified",
+ "verified_at": null,
+ "video_url": "",
+ "zoned_for": null
+}

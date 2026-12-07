@@ -1,0 +1,182 @@
+{
+ "absolute_url": "https://uae.dubizzle.com/property-agencies/lorana-properties-300393/",
+ "agency_id": 300393,
+ "breadcrumbs": [
+  {
+   "title": "",
+   "url": "https://uae.dubizzle.com/",
+   "url_path": ""
+  },
+  {
+   "title": "Real Estate Agencies in UAE",
+   "url": "https://uae.dubizzle.com/property-agencies/",
+   "url_path": "/property-agencies/"
+  },
+  {
+   "title": "Lorana Properties",
+   "url": ""
+  }
+ ],
+ "category_details": {
+  "property-for-rent/commercial": true,
+  "property-for-rent/residential": true,
+  "property-for-rent/short-term": false,
+  "property-for-rent/short-term-daily": false,
+  "property-for-sale/commercial": false,
+  "property-for-sale/land": false,
+  "property-for-sale/multiple-units": false,
+  "property-for-sale/residential": true
+ },
+ "description": {
+  "ar": "",
+  "en": ""
+ },
+ "has_email": true,
+ "has_phone_number": false,
+ "id": "b3ec26b5-8d73-4b7a-89eb-4768dda2d2c8",
+ "is_holiday_homes_agency": false,
+ "license_numbers": [
+  {
+   "name": {
+    "ar": "ريرا",
+    "en": "RERA"
+   },
+   "tooltip": {
+    "ar": "رقم الترخيص الصادر عن مؤسسة التنظيم العقاري في دبي",
+    "en": "The licence number issued by Dubai's Real Estate Regulatory Agency"
+   },
+   "value": "57500"
+  }
+ ],
+ "logo": "https://dbz-images.dubizzle.com/profiles/property_agency/2026/03/17/2a693e0eeba0421db3a94e4a8a777482-.jpg?impolicy=agency",
+ "logo_v2": "",
+ "name": {
+  "ar": "Lorana Properties",
+  "en": "Lorana Properties"
+ },
+ "property_types": [
+  {
+   "ar": "محل",
+   "en": "Shop"
+  },
+  {
+   "ar": "فيلا",
+   "en": "Villa"
+  },
+  {
+   "ar": "شقة",
+   "en": "Apartment"
+  },
+  {
+   "ar": "تاونهاوس",
+   "en": "Townhouse"
+  },
+  {
+   "ar": "مستودع",
+   "en": "Warehouse"
+  },
+  {
+   "ar": "مكتب",
+   "en": "Office"
+  }
+ ],
+ "service_areas": [
+  {
+   "ar": "موتور سيتي",
+   "en": "Motor City"
+  },
+  {
+   "ar": "ند الشبا",
+   "en": "Nad Al Sheba"
+  },
+  {
+   "ar": "مرسى خور دبي",
+   "en": "Dubai Creek Harbour"
+  },
+  {
+   "ar": "ميدان",
+   "en": "Meydan"
+  },
+  {
+   "ar": "مدينة محمد بن راشد (MBR City)",
+   "en": "Mohammed Bin Rashid City (MBR City)"
+  },
+  {
+   "ar": "شارع الشيخ مكتوم بن راشد‬",
+   "en": "Sheikh Maktoum Bin Rashid Street"
+  },
+  {
+   "ar": "نخلة جبل علي",
+   "en": "Palm Jebel Ali"
+  },
+  {
+   "ar": "مركز دبي المالي العالمي",
+   "en": "DIFC"
+  },
+  {
+   "ar": "(أكويا من داماك) داماك هيلز 2",
+   "en": "DAMAC Hills 2 (Akoya by DAMAC)"
+  },
+  {
+   "ar": "مدينة دبي الصناعية",
+   "en": "Dubai Industrial City"
+  },
+  {
+   "ar": "مجمع دبي للعلوم",
+   "en": "Dubai Science Park"
+  },
+  {
+   "ar": "الجادة",
+   "en": "Aljada"
+  },
+  {
+   "ar": "مجمع دبي للاستثمار",
+   "en": "Dubai Investments Park (DIP)"
+  },
+  {
+   "ar": "المدينة العالمية المرحلة 2 (ورسان 4)",
+   "en": "International City Phase 2 (Warsan 4)"
+  },
+  {
+   "ar": "قرية جميرا الدائرية",
+   "en": "Jumeirah Village Circle (JVC)"
+  },
+  {
+   "ar": "دبي الجنوب",
+   "en": "Dubai South"
+  },
+  {
+   "ar": "المرابع العربية 3",
+   "en": "Arabian Ranches 3"
+  },
+  {
+   "ar": "مجان",
+   "en": "Majan"
+  },
+  {
+   "ar": "الخليج التجاري",
+   "en": "Business Bay"
+  },
+  {
+   "ar": "الصنعاء",
+   "en": "Al Seanneeah"
+  },
+  {
+   "ar": "مويلح التجاري",
+   "en": "Muwaileh Commercial"
+  },
+  {
+   "ar": "مجمع دبي لاند ريزيدنس (DLRC)",
+   "en": "Dubai Land Residence Complex (DLRC)"
+  },
+  {
+   "ar": "داماك ريفرسايد",
+   "en": "DAMAC Riverside"
+  },
+  {
+   "ar": "مدن",
+   "en": "Mudon"
+  }
+ ],
+ "slug": "lorana-properties-300393"
+}

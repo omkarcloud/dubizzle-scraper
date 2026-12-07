@@ -1,0 +1,42 @@
+{
+ "count": 2,
+ "next": null,
+ "previous": null,
+ "results": {
+  "seller_details": {
+   "name": "Alyase Car Rental",
+   "initials": "AC",
+   "join_date": "2025-01-29T11:25:04Z",
+   "photo_url": "https://dbz-images.dubizzle.com/profiles/user/2025/01/29/9220b8b72cad4100a7b80abd03b764fa-.jpg?impolicy=up",
+   "is_private": false,
+   "is_active": true,
+   "is_verified_user": true
+  },
+  "listings": [
+   {
+    "name": "2021 Mitsubishi Attrage GLX GCC Specs",
+    "price": "13000.00",
+    "link": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/attrage/2026/11/05/2021-mitsubishi-attrage-glx-gcc-specs-2-077---8628c1ce39244fa9939418fb85648f4e/",
+    "photo": "https://dbz-images.dubizzle.com/images/2026/11/05/e49fb631bf3e4abba12f33ba26c8ee1d-.jpg?impolicy=lpc",
+    "object_id": "item:4:2:2273:100861709",
+    "photos_count": 13,
+    "category_names": [
+     "Mitsubishi",
+     "Attrage"
+    ]
+   },
+   {
+    "name": "2021 Mitsubishi Attrage GLS GCC Specs",
+    "price": "13000.00",
+    "link": "https://dubai.dubizzle.com/motors/used-cars/mitsubishi/attrage/2026/11/19/2021-mitsubishi-attrage-gls-gcc-specs-2-018---b201228bb0ff4120b933412b994ee337/",
+    "photo": "https://dbz-images.dubizzle.com/images/2026/11/19/1e359fbf79594485aad0a58fda6c67c9-.jpg?impolicy=lpc",
+    "object_id": "item:4:2:2273:101016402",
+    "photos_count": 20,
+    "category_names": [
+     "Mitsubishi",
+     "Attrage"
+    ]
+   }
+  ]
+ }
+}

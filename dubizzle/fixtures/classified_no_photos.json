@@ -1,0 +1,629 @@
+{
+ "vas": null,
+ "leads": {
+  "business_rating": null,
+  "is_phone_number_available": true,
+  "user_rating": {
+   "rating": 3.7,
+   "reviews_count": 6
+  },
+  "hide_public_profile": false,
+  "viewed_at": null,
+  "chat": {
+   "version": 1,
+   "conversation_id": "14088068:861",
+   "users": {
+    "participants": [
+     "b6a98e3a-26d2-49ce-9559-c3a580c4793a"
+    ]
+   },
+   "listing_metadata": {
+    "cL2Id": 852,
+    "adId": 14088068,
+    "imagesCount": 1,
+    "cL1Name": "classified",
+    "categoryId": 861,
+    "cL4Id": 861,
+    "listerId": "b6a98e3a-26d2-49ce-9559-c3a580c4793a",
+    "neighbourhood": "Al Barsha South 3",
+    "itemContext": {
+     "highlighted": 1,
+     "promoted": false
+    },
+    "cL1Id": 1,
+    "cL3Name": "mobile-phones",
+    "cL2Name": "mobile-phones-pdas",
+    "cL4Name": "samsung",
+    "cL3Id": 853,
+    "cityId": 2,
+    "userId": 6437026
+   },
+   "metadata": {
+    "lister_id": "b6a98e3a-26d2-49ce-9559-c3a580c4793a",
+    "badges": {
+     "highlighted": true,
+     "verified": true,
+     "active": true,
+     "promoted": false
+    },
+    "location": {
+     "ar": "البرشاء جنوب 3, البرشاء جنوب, البرشاء, دبي, الإمارات",
+     "en": "Al Barsha South 3, Al Barsha South, Al Barsha, Dubai, UAE"
+    },
+    "listing_url": {
+     "ar": "https://dubai.dubizzle.com/ar/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+     "en": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/"
+    },
+    "date_created": 1783586474000,
+    "price": 1800.0,
+    "listing_identifier": "aXRlbTo0OjI6ODYxOjE0MDg4MDY4",
+    "category_id": 861,
+    "image_url": "",
+    "title": {
+     "ar": "Samsung s25 fe brand new, with 12 month samsung warranty",
+     "en": "Samsung s25 fe brand new, with 12 month samsung warranty"
+    },
+    "is_verified_user": true,
+    "listing_uuid": "9df1a1dc-af70-4e42-95eb-9a0e14db9d09",
+    "is_premium": false
+   }
+  },
+  "review_possible": true
+ },
+ "variation_options": [
+  {
+   "attribute": {
+    "dbz_id": 171,
+    "slug": "model",
+    "name_ar": "الموديل",
+    "name_en": "Model",
+    "id": "ad47ca408f9443278413e42892c55523",
+    "ordering": 2
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 26184,
+      "slug": "galaxy-s25",
+      "name_ar": "جالكسي S25",
+      "name_en": "Galaxy S25",
+      "id": "a12f28d2ea754d77ad306c6aa4da32fb",
+      "ordering": 0
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "dbz_id": 15150,
+    "slug": "color",
+    "name_ar": "اللون",
+    "name_en": "Color",
+    "id": "a8c9f7bd7d9d4e8eb09875c790709d08",
+    "ordering": 3
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 26368,
+      "slug": "blue",
+      "name_ar": "أزرق",
+      "name_en": "Blue",
+      "id": "ef1d98ff427d45ec9185fbe465ed4703",
+      "ordering": 0
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "dbz_id": 359,
+    "slug": "storage_capacity",
+    "name_ar": "سعة التخزين",
+    "name_en": "Storage Capacity",
+    "id": "c2c67a0ed8ea4f4ea006cb93d4967958",
+    "ordering": 4
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 8489,
+      "slug": "256-gb",
+      "name_ar": "256 غيغابايت",
+      "name_en": "256 GB",
+      "id": "8ed25a1f0818465c8bffeb2b0e15e97c",
+      "ordering": 3
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "dbz_id": 67,
+    "slug": "warranty",
+    "name_ar": "ضمان",
+    "name_en": "Warranty",
+    "id": "82868d66dc0a487e95230fde086a9d3f",
+    "ordering": 5
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 737,
+      "slug": "yes",
+      "name_ar": "نعم",
+      "name_en": "Yes",
+      "id": "5fd5367cd11246e99e67c280fa17bceb",
+      "ordering": 1
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "dbz_id": 187,
+    "slug": "memory_ram",
+    "name_ar": "الذاكرة (رام)",
+    "name_en": "Memory (RAM)",
+    "id": "37190fcbdc584c46b776a2b0ddf872c6",
+    "ordering": 7
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 2071,
+      "slug": "8-gb",
+      "name_ar": "8 غيغابايت",
+      "name_en": "8 GB",
+      "id": "47113a7ea42d4ed0a55f76846c601c8d",
+      "ordering": 0
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "dbz_id": 354,
+    "slug": "version",
+    "name_ar": "إصدار",
+    "name_en": "Version",
+    "id": "c402af68e2b54187a47965a4ee9ed03b",
+    "ordering": 9
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 8468,
+      "slug": "uae",
+      "name_ar": "الإمارات العربية المتحدة",
+      "name_en": "UAE",
+      "id": "02a433d252664ddb9bcae23e0a580124",
+      "ordering": 1
+     }
+    }
+   ]
+  },
+  {
+   "attribute": {
+    "dbz_id": 356,
+    "slug": "carrier_lock",
+    "name_ar": "قفل شريحة الجوال",
+    "name_en": "Carrier Lock",
+    "id": "b2bb06cd21a94758a6bfdf991bcfaa0e",
+    "ordering": 14
+   },
+   "options": [
+    {
+     "variant": {
+      "max_quantity": 0,
+      "discount_percentage": "0",
+      "short_url": "https://dubizzle.com/s/D2xGwu",
+      "listing_id": 14088068,
+      "listing_uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+      "price": {
+       "currency": "AED",
+       "formatted": "1,800",
+       "raw": "1800.00"
+      },
+      "photo_url": "",
+      "stock_level": "out_of_stock",
+      "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+      "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+      "pre_discount_price": "0"
+     },
+     "tag": {
+      "dbz_id": 8477,
+      "slug": "yes",
+      "name_ar": "نعم",
+      "name_en": "Yes",
+      "id": "8d8f3e31a0f247f29261723767f416b4",
+      "ordering": 0
+     }
+    }
+   ]
+  }
+ ],
+ "listing": {
+  "car_finance_lead_enabled": false,
+  "content_type_id": 214,
+  "is_remote_job": false,
+  "object_id": "item:4:2:861:14088068",
+  "listing_id": 14088068,
+  "is_reserved": false,
+  "is_coming_soon": false,
+  "description": "I'm selling my brand new Samsung Galaxy S25 FE in blue. It's in new condition with no damages. Comes with 256 GB storage and active Samsung warranty for 12 months. Phone is original, fully functional, and includes all factory accessories and documentation (charger and box) as provided by Samsung. <br><br>Product specifications:<br>- Age: Brand New<br>- Model: Galaxy S25<br>- Color: Blue<br>- Storage: 256 GB<br>- Warranty: Yes (12 months Samsung)<br>- Condition: New<br>- Damages: No",
+  "has_video_url": false,
+  "absolute_url": "https://dubai.dubizzle.com/classified/mobile-phones-pdas/mobile-phones/samsung/2026/7/9/samsung-s25-fe-brand-new-with-12-month-sam-2-960---9df1a1dcaf704e4295eb9a0e14db9d09/",
+  "hide_whatsapp_cta": false,
+  "return_policy": {
+   "days": 14
+  },
+  "uuid": "9df1a1dcaf704e4295eb9a0e14db9d09",
+  "is_verified_user": true,
+  "show_car_finance_cta": false,
+  "short_url": "https://dubizzle.com/s/D2xGwu",
+  "breadcrumbs": [
+   {
+    "label": {
+     "en": "Classifieds",
+     "ar": "إعلانات مبوبة"
+    },
+    "path": "classified/"
+   },
+   {
+    "label": {
+     "en": "Mobile Phones & Tablets",
+     "ar": "هواتف محمولة وتابلت"
+    },
+    "path": "classified/mobile-phones-pdas/"
+   },
+   {
+    "label": {
+     "en": "Mobile Phones",
+     "ar": "هواتف محمولة"
+    },
+    "path": "classified/mobile-phones-pdas/mobile-phones/"
+   },
+   {
+    "label": {
+     "en": "Samsung",
+     "ar": "سامسونج"
+    },
+    "path": "classified/mobile-phones-pdas/mobile-phones/samsung/"
+   }
+  ],
+  "photos": [],
+  "is_verified_business": false,
+  "price": {
+   "currency": "AED",
+   "formatted": "1,800",
+   "raw": "1800.00"
+  },
+  "photos_combined": [],
+  "details": {
+   "rental_details": [],
+   "primary": [
+    {
+     "label": "Age",
+     "value": "Brand New",
+     "slug": "age"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy S25",
+     "slug": "model"
+    },
+    {
+     "label": "Color",
+     "value": "Blue",
+     "slug": "color"
+    },
+    {
+     "label": "Storage Capacity",
+     "value": "256 GB",
+     "slug": "storage_capacity"
+    }
+   ],
+   "secondary": [
+    {
+     "label": "Warranty",
+     "value": "Yes",
+     "slug": "warranty"
+    },
+    {
+     "label": "Memory (RAM)",
+     "value": "8 GB",
+     "slug": "memory_ram"
+    },
+    {
+     "label": "Condition",
+     "value": "New",
+     "slug": "condition"
+    },
+    {
+     "label": "Version",
+     "value": "UAE",
+     "slug": "version"
+    },
+    {
+     "label": "Percentage of Battery Health",
+     "value": "Above 85%",
+     "slug": "percentage_of_battery_health"
+    },
+    {
+     "label": "Damages on Device",
+     "value": "No",
+     "slug": "damages_on_device"
+    },
+    {
+     "label": "Accompaniments",
+     "value": "Box, Charger",
+     "slug": "accompaniments"
+    },
+    {
+     "label": "Carrier Lock",
+     "value": "Yes",
+     "slug": "carrier_lock"
+    },
+    {
+     "label": "Screen Size",
+     "value": "3.9 in",
+     "slug": "screen_size"
+    }
+   ],
+   "make_model_trim": [],
+   "requirements": []
+  },
+  "is_editable": true,
+  "company": {
+   "name": null,
+   "logo": null,
+   "is_confidential": false,
+   "url": ""
+  },
+  "ai_chat_enabled": false,
+  "car_trade_in_lead_enabled": false,
+  "pre_discount_price": "0",
+  "max_quantity": 0,
+  "discount_percentage": "0",
+  "delivery_location_charges": [],
+  "is_chat_enabled": true,
+  "inspection_date": null,
+  "is_promoted": false,
+  "job_role": "",
+  "encoded_object_id": "aXRlbTo0OjI6ODYxOjE0MDg4MDY4",
+  "categories": [
+   {
+    "slug": "classified",
+    "legacy_id": 1,
+    "full_slug": "classified",
+    "id": "1a2e22b4-0d2d-408a-a23c-672a28b24df8",
+    "name": "Classifieds"
+   },
+   {
+    "slug": "mobile-phones-pdas",
+    "legacy_id": 852,
+    "full_slug": "classified/mobile-phones-pdas",
+    "id": "e4126e15-10c3-4f55-b6b8-973d50ecab09",
+    "name": "Mobile Phones & Tablets"
+   },
+   {
+    "slug": "mobile-phones",
+    "legacy_id": 853,
+    "full_slug": "classified/mobile-phones-pdas/mobile-phones",
+    "id": "3cc34cec-08ea-45fa-8fa2-2acfbf8a91e0",
+    "name": "Mobile Phones"
+   },
+   {
+    "slug": "samsung",
+    "legacy_id": 861,
+    "full_slug": "classified/mobile-phones-pdas/mobile-phones/samsung",
+    "id": "522da83c-e9f9-485f-99e2-669b38a3c78e",
+    "name": "Samsung"
+   }
+  ],
+  "location": {
+   "coordinates": {
+    "lng": "55.22768152",
+    "lat": "25.05781528"
+   },
+   "name": "Al Barsha South 3, Al Barsha South, Al Barsha, Dubai, UAE",
+   "id": [
+    62184,
+    62285,
+    80,
+    199,
+    4
+   ]
+  },
+  "is_cotw_booked": false,
+  "meta_description": null,
+  "show_car_finance": false,
+  "long_description": null,
+  "listing_uuid": "9df1a1dc-af70-4e42-95eb-9a0e14db9d09",
+  "is_ai_paa": true,
+  "is_featured": true,
+  "inventory_type": "",
+  "name": "Samsung s25 fe brand new, with 12 month samsung warranty",
+  "estimated_delivery_date": "2026-12-12T10:29:41.744375+00:00",
+  "tracking": {
+   "neighbourhood": {
+    "name": "Al Barsha South 3",
+    "id": 62184
+   },
+   "legacy_id": 14088068
+  },
+  "car_finance_calculator_enabled": false,
+  "personal_finance_lead_enabled": false,
+  "estimated_delivery_expires_in": {
+   "days": 0,
+   "hours": 6,
+   "minutes": 30,
+   "seconds": 18
+  },
+  "inspection_status": "not_available",
+  "action_urls": {
+   "inspection": "https://vas.dubizzle.com/inspection/",
+   "upgrade": "https://dubai.dubizzle.com/products/select/522da83c-e9f9-485f-99e2-669b38a3c78e/9df1a1dc-af70-4e42-95eb-9a0e14db9d09/",
+   "upgrade_urls": {
+    "web": "https://dubai.dubizzle.com/products/select/522da83c-e9f9-485f-99e2-669b38a3c78e/9df1a1dc-af70-4e42-95eb-9a0e14db9d09/",
+    "app": "https://dubai.dubizzle.com/products/select/522da83c-e9f9-485f-99e2-669b38a3c78e/9df1a1dc-af70-4e42-95eb-9a0e14db9d09/"
+   },
+   "car_report_url": null
+  },
+  "is_export_car": false,
+  "seller_account_type": "IN",
+  "posted_timestamp": 1783586474,
+  "is_inspected_by_dubizzle": false,
+  "stock_level": "out_of_stock",
+  "delivery_location_slugs": [],
+  "personal_finance_calculator_enabled": false,
+  "expired_timestamp": 1786177485,
+  "is_cotd_booked": false
+ },
+ "ad_ops": {
+  "CL_Listing": "CLMB",
+  "lang": "en",
+  "CL_SubCat": 861,
+  "page_type": "dpv",
+  "language": "en",
+  "site_cat_4": "samsung",
+  "loc": "UAE, Dubai, Al Barsha, Al Barsha South, Al Barsha South 3",
+  "image_url": null,
+  "place_id": "62184",
+  "ad_unit": "classified mobile-phones-pdas mobile-phones samsung",
+  "lister_id": 6437026,
+  "site": "dubai",
+  "price_band_aed": "1.5K-2K",
+  "emirate": "dubai",
+  "site_cat_1": "classified",
+  "site_cat_3": "mobile-phones",
+  "site_cat_2": "mobile-phones-pdas",
+  "price_aed": "1800.00"
+ },
+ "lister": {
+  "business": null,
+  "last_name": "SH",
+  "is_phone_number_verified": true,
+  "is_facebook_verified": false,
+  "is_verified_user": true,
+  "auto_agent_id": null,
+  "is_verified_business": false,
+  "id": "b6a98e3a-26d2-49ce-9559-c3a580c4793a",
+  "active_listings_count": 2,
+  "agent_type": null,
+  "legacy_id": 6437026,
+  "is_sms_enabled": true,
+  "photo_url": null,
+  "name": "heydar SH",
+  "encrypted_user_id": "mya2QDbC5Koh1oQTl_KMMSmbIhAScxKMj-bxwyR3icY=",
+  "is_email_verified": true,
+  "joined_timestamp": 1427260438,
+  "initials": "HS",
+  "is_agent": false,
+  "is_whatsapp_enabled": false,
+  "first_name": "heydar"
+ }
+}

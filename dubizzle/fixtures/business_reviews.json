@@ -1,0 +1,116 @@
+{
+ "items_per_page": 10,
+ "reviewed_for": null,
+ "review_score": 5.0,
+ "total_number_of_reviews": 5,
+ "next": null,
+ "previous": null,
+ "reviews": [
+  {
+   "review_id": "201ddf50-b493-4099-8a0b-6e3d1ae1a345",
+   "reviewed_by": "d848818b-c8ac-456f-9426-93027011c2a4",
+   "reviewed_by_user_name": "mahmood hassan",
+   "reviewed_by_user_image": null,
+   "review_score": 5,
+   "reviewed_anonymously": false,
+   "interaction_chips": [],
+   "reviewed_as": "buyer_from_business",
+   "listing_id": 100406461,
+   "category_id": 894,
+   "posted_on": "2 days ago",
+   "review_message": "I called slightly late but even then they responded. Hope I can get a BOTIM call or Whatsapp call. Interested in SHAMAX FX200, I will buy around 20 of dec to export to pakistan on my transfer of Residence from UAE to Pakistan.",
+   "reply_messages": [],
+   "reviewed_by_first_name": "mahmood",
+   "reviewed_by_user_verified": false
+  },
+  {
+   "review_id": "dec35c92-aa84-44fc-ae4a-738ae7dffcd8",
+   "reviewed_by": "e3590a34-79cc-4e9f-a9ca-a72ef02b736f",
+   "reviewed_by_user_name": "Amr sorour",
+   "reviewed_by_user_image": null,
+   "review_score": 5,
+   "reviewed_anonymously": false,
+   "interaction_chips": [],
+   "reviewed_as": "buyer_from_business",
+   "listing_id": 100235779,
+   "category_id": 3328,
+   "posted_on": "2 months ago",
+   "review_message": null,
+   "reply_messages": [],
+   "reviewed_by_first_name": "Amr",
+   "reviewed_by_user_verified": true
+  },
+  {
+   "review_id": "c19467d1-0918-461e-8186-ada96a21f20f",
+   "reviewed_by": "dd4f39c6-e889-4bf8-b0da-7d0d743f3605",
+   "reviewed_by_user_name": "Ахмед ",
+   "reviewed_by_user_image": null,
+   "review_score": 5,
+   "reviewed_anonymously": false,
+   "interaction_chips": [],
+   "reviewed_as": "buyer_from_business",
+   "listing_id": 10203838,
+   "category_id": 2439,
+   "posted_on": "1 year ago",
+   "review_message": "",
+   "reply_messages": [],
+   "reviewed_by_first_name": "Ахмед",
+   "reviewed_by_user_verified": true
+  },
+  {
+   "review_id": "54a76e2e-e388-47ac-9a87-a950a476aaa3",
+   "reviewed_by": "7f365b14-2eeb-46f5-b3f4-cff47c2db555",
+   "reviewed_by_user_name": "Sami Jabari ",
+   "reviewed_by_user_image": null,
+   "review_score": 5,
+   "reviewed_anonymously": false,
+   "interaction_chips": [],
+   "reviewed_as": "buyer_from_business",
+   "listing_id": 10195081,
+   "category_id": 896,
+   "posted_on": "1 year ago",
+   "review_message": "good quad, powerful, thnx",
+   "reply_messages": [],
+   "reviewed_by_first_name": "Sami Jabari",
+   "reviewed_by_user_verified": false
+  },
+  {
+   "review_id": "adf02771-6d81-4c9a-bd55-8c3c7649c5fb",
+   "reviewed_by": "14b8342f-b8db-4f75-9536-43a4472c8990",
+   "reviewed_by_user_name": "Iman Tim",
+   "reviewed_by_user_image": "https://dbz-images.dubizzle.com/images/2025/01/28/2595ff983d844dbab91df9bcab404326-.jpg?impolicy=dpc",
+   "review_score": 5,
+   "reviewed_anonymously": false,
+   "interaction_chips": [
+    {
+     "chip_id": 1,
+     "chip_description_en": "Polite",
+     "chip_description_ar": "لبق"
+    },
+    {
+     "chip_id": 2,
+     "chip_description_en": "Fast Replies",
+     "chip_description_ar": "ردود سريعة"
+    },
+    {
+     "chip_id": 3,
+     "chip_description_en": "Fair Price",
+     "chip_description_ar": "سعر ممتاز"
+    },
+    {
+     "chip_id": 4,
+     "chip_description_en": "On-time",
+     "chip_description_ar": "مواعيد دقيقة"
+    }
+   ],
+   "reviewed_as": "buyer_from_business",
+   "listing_id": 10191498,
+   "category_id": 891,
+   "posted_on": "1 year ago",
+   "review_message": "Fair prices and quick response",
+   "reply_messages": [],
+   "reviewed_by_first_name": "Iman",
+   "reviewed_by_user_verified": false
+  }
+ ]
+}

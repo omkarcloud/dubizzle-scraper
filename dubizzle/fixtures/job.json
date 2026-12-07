@@ -1,0 +1,310 @@
+{
+ "lister": {
+  "name": "Jawad Abdel",
+  "photo_url": null,
+  "auto_agent_id": null,
+  "agent_type": null,
+  "is_whatsapp_enabled": false,
+  "is_facebook_verified": false,
+  "id": "f17f0a96-79ee-49c8-962d-01967c0c04ab",
+  "joined_timestamp": 1429350153,
+  "last_name": "Abdel",
+  "encrypted_user_id": "5qJb7qpM48kcKFASDUi57iZi0ri0dGORyDWt1a87DB0=",
+  "is_verified_business": false,
+  "is_verified_user": false,
+  "is_sms_enabled": true,
+  "first_name": "Jawad",
+  "initials": "JA",
+  "active_listings_count": 0,
+  "is_phone_number_verified": true,
+  "business": null,
+  "is_agent": false,
+  "is_email_verified": true,
+  "legacy_id": 6556971
+ },
+ "listing": {
+  "name": "Accountant & Commercial Executive",
+  "return_policy": {
+   "days": 14
+  },
+  "pre_discount_price": "0",
+  "photos": [],
+  "is_featured": true,
+  "discount_percentage": "0",
+  "is_cotw_booked": false,
+  "price": {
+   "raw": "",
+   "formatted": "",
+   "currency": ""
+  },
+  "hide_whatsapp_cta": false,
+  "car_trade_in_lead_enabled": false,
+  "object_id": "item:4:2:50:101186257",
+  "estimated_delivery_date": "2026-12-12T10:04:14.697066+00:00",
+  "listing_uuid": "60e7e2ee-5a96-44fc-af1a-b8d08473e006",
+  "inspection_date": null,
+  "ai_chat_enabled": false,
+  "photos_combined": [],
+  "listing_id": 101186257,
+  "tracking": {
+   "neighbourhood": {
+    "id": 15003,
+    "name": "Ithraa Tower"
+   },
+   "legacy_id": 101186257
+  },
+  "is_verified_business": false,
+  "is_promoted": false,
+  "is_verified_user": false,
+  "absolute_url": "https://dubai.dubizzle.com/jobs/accounting-finance/2026/12/05/accountant-commercial-executive-2-167---60e7e2ee5a9644fcaf1ab8d08473e006/",
+  "show_car_finance": false,
+  "car_finance_lead_enabled": false,
+  "personal_finance_lead_enabled": false,
+  "categories": [
+   {
+    "name": "Jobs",
+    "legacy_id": 4,
+    "slug": "jobs",
+    "full_slug": "jobs",
+    "id": "90652bc3-1ef1-48b9-96db-15498d34ad8c"
+   },
+   {
+    "name": "Accounting / Finance",
+    "legacy_id": 50,
+    "slug": "accounting-finance",
+    "full_slug": "jobs/accounting-finance",
+    "id": "dc7d35e2-bf85-42d1-a689-c7baf588a812"
+   }
+  ],
+  "company": {
+   "name": "Anhar Alhayat",
+   "logo": null,
+   "is_confidential": false,
+   "url": ""
+  },
+  "is_ai_paa": false,
+  "delivery_location_charges": [],
+  "encoded_object_id": "aXRlbTo0OjI6NTA6MTAxMTg2MjU3",
+  "breadcrumbs": [
+   {
+    "label": {
+     "en": "Jobs",
+     "ar": "وظائف شاغرة"
+    },
+    "path": "jobs/"
+   },
+   {
+    "label": {
+     "en": "Accounting / Finance",
+     "ar": "المحاسبة / المالية"
+    },
+    "path": "jobs/accounting-finance/"
+   },
+   {
+    "label": {
+     "en": "Accountant",
+     "ar": "محاسب"
+    },
+    "path": "jobs/accounting-finance/s/role/accountant/"
+   }
+  ],
+  "car_finance_calculator_enabled": false,
+  "stock_level": "out_of_stock",
+  "estimated_delivery_expires_in": {
+   "days": 0,
+   "hours": 6,
+   "minutes": 55,
+   "seconds": 45
+  },
+  "is_chat_enabled": false,
+  "location": {
+   "id": [
+    15003,
+    127,
+    199,
+    4
+   ],
+   "coordinates": {
+    "lng": "55.33974800",
+    "lat": "25.24411700"
+   },
+   "name": "Ithraa Tower, Al Garhoud, Dubai, UAE"
+  },
+  "uuid": "60e7e2ee5a9644fcaf1ab8d08473e006",
+  "is_reserved": false,
+  "has_video_url": false,
+  "job_role": "Accountant",
+  "meta_description": null,
+  "is_remote_job": false,
+  "short_url": "https://dubizzle.com/s/DmGq9KZ",
+  "is_cotd_booked": false,
+  "seller_account_type": "IN",
+  "is_coming_soon": false,
+  "posted_timestamp": 1796462045,
+  "personal_finance_calculator_enabled": false,
+  "delivery_location_slugs": [],
+  "inventory_type": "",
+  "content_type_id": 234,
+  "max_quantity": 0,
+  "is_export_car": false,
+  "long_description": null,
+  "action_urls": {
+   "inspection": "https://vas.dubizzle.com/inspection/",
+   "upgrade": "https://dubai.dubizzle.com/products/select/dc7d35e2-bf85-42d1-a689-c7baf588a812/60e7e2ee-5a96-44fc-af1a-b8d08473e006/",
+   "upgrade_urls": {
+    "web": "",
+    "app": ""
+   },
+   "car_report_url": null
+  },
+  "details": {
+   "rental_details": [],
+   "make_model_trim": [],
+   "requirements": [],
+   "secondary": [
+    {
+     "label": "Benefits",
+     "value": "As per UAE law",
+     "slug": "benefits"
+    },
+    {
+     "label": "Minimum Education Level",
+     "value": "Bachelors Degree",
+     "slug": "required_education_level"
+    },
+    {
+     "label": "Company Size",
+     "value": "11-50",
+     "slug": "company_size"
+    },
+    {
+     "label": "Skill",
+     "value": "Accounting, Accounts Receivable, Client Management Skills, Coordination, Purchasing, Microsoft Office, Sales Management, Procurement, Financial Reporting",
+     "slug": "skill"
+    },
+    {
+     "label": "Industry",
+     "value": "Food & Beverages",
+     "slug": "industry"
+    }
+   ],
+   "primary": [
+    {
+     "label": "Monthly Salary",
+     "value": "4,000 - 5,999",
+     "slug": "salary"
+    },
+    {
+     "label": "Remote Job",
+     "value": "No",
+     "slug": "remote_job"
+    },
+    {
+     "label": "Employment Type",
+     "value": "Full Time",
+     "slug": "required_commitment"
+    },
+    {
+     "label": "Gender",
+     "value": "Any",
+     "slug": "gender"
+    },
+    {
+     "label": "Minimum Work Experience",
+     "value": "2-5 Years",
+     "slug": "required_work_experience"
+    }
+   ]
+  },
+  "show_car_finance_cta": false,
+  "is_editable": true,
+  "is_inspected_by_dubizzle": false,
+  "expired_timestamp": 1799053907,
+  "description": "Key Responsibilities<br/>•\tManage sales and purchasing activities.<br/>•\tCoordinate with suppliers, customers and business partners.<br/>•\tHandle client inquiries, quotations, orders and invoicing.<br/>•\tMonitor purchase orders, sales orders and stock movements.<br/>•\tMaintain accurate financial and commercial records.<br/>•\tHandle daily accounting operations and financial transactions.<br/>•\tManage VAT preparation and filing in compliance with UAE regulations.<br/>•\tHandle Corporate Tax-related matters and filing requirements.<br/>•\tPrepare reports and support overall business operations.<br/><br/>Requirements<br/>•\tBachelor's degree in Accounting, Finance or a related field.<br/>•\tProven experience in accounting and commercial operations.<br/>•\tGood knowledge of UAE VAT and Corporate Tax regulations.<br/>•\tPractical experience in sales and purchasing management.<br/>•\tExcellent verbal and written communication skills in English.<br/>•\tStrong negotiation, coordination and client-handling skills.<br/>•\tGood knowledge of accounting software and MS Excel.<br/>•\tAbility to multitask and work independently.<br/>",
+  "inspection_status": "not_available"
+ },
+ "ad_ops": {
+  "site": "dubai",
+  "site_cat_2": "accounting-finance",
+  "lister_id": 6556971,
+  "language": "en",
+  "CL_Listing": "JBAC",
+  "lang": "en",
+  "ad_unit": "jobs accounting-finance",
+  "place_id": "15003",
+  "page_type": "dpv",
+  "site_cat_1": "jobs",
+  "image_url": null,
+  "loc": "UAE, Dubai, Al Garhoud, Ithraa Tower",
+  "emirate": "dubai",
+  "CL_SubCat": 50
+ },
+ "vas": null,
+ "leads": {
+  "hide_public_profile": false,
+  "business_rating": null,
+  "chat": {
+   "conversation_id": "101186257:50",
+   "version": 1,
+   "users": {
+    "participants": [
+     "f17f0a96-79ee-49c8-962d-01967c0c04ab"
+    ]
+   },
+   "listing_metadata": {
+    "categoryId": 50,
+    "neighbourhood": "Ithraa Tower",
+    "cL2Name": "accounting-finance",
+    "userId": 6556971,
+    "adId": 101186257,
+    "cL2Id": 50,
+    "listerId": "f17f0a96-79ee-49c8-962d-01967c0c04ab",
+    "cityId": 2,
+    "imagesCount": 1,
+    "cL1Name": "jobs",
+    "cL1Id": 4,
+    "itemContext": {
+     "promoted": false,
+     "highlighted": 1
+    }
+   },
+   "metadata": {
+    "listing_identifier": "aXRlbTo0OjI6NTA6MTAxMTg2MjU3",
+    "location": {
+     "ar": "برج إثراء, القرهود, دبي, الإمارات",
+     "en": "Ithraa Tower, Al Garhoud, Dubai, UAE"
+    },
+    "title": {
+     "ar": "Accountant & Commercial Executive",
+     "en": "Accountant & Commercial Executive"
+    },
+    "lister_id": "f17f0a96-79ee-49c8-962d-01967c0c04ab",
+    "badges": {
+     "promoted": false,
+     "active": true,
+     "highlighted": true,
+     "verified": true
+    },
+    "listing_url": {
+     "ar": "https://dubai.dubizzle.com/ar/jobs/accounting-finance/2026/12/05/accountant-commercial-executive-2-167---60e7e2ee5a9644fcaf1ab8d08473e006/",
+     "en": "https://dubai.dubizzle.com/jobs/accounting-finance/2026/12/05/accountant-commercial-executive-2-167---60e7e2ee5a9644fcaf1ab8d08473e006/"
+    },
+    "price": 0.0,
+    "date_created": 1796462045483,
+    "category_id": 50,
+    "image_url": "",
+    "is_verified_user": false,
+    "listing_uuid": "60e7e2ee-5a96-44fc-af1a-b8d08473e006",
+    "is_premium": false
+   }
+  },
+  "user_rating": {
+   "rating": 0.0,
+   "reviews_count": 0
+  },
+  "review_possible": false,
+  "viewed_at": null,
+  "is_phone_number_available": false
+ },
+ "variation_options": []
+}

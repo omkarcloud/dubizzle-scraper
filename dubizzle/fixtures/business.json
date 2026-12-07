@@ -1,0 +1,36 @@
+{
+ "id": "2c9f400a-be5f-4f3d-a861-d86fdc844e76",
+ "name": "Sharmax Motorcycles",
+ "description": "At Sharmax, we specialize in ATVs, motorcycles, buggy and golf carts for an active lifestyle. Our focus is on providing reliable vehicles and accessories to fuel your outdoor adventures and thrilling experiences.",
+ "joining_date": "2024-11-05T06:44:40.063992Z",
+ "rating": "5.0",
+ "reviews_count": 5,
+ "short_url": "https://dubizzle.com/b/LJ9ACr5fTz2oYdhv3IROdg",
+ "logo": "https://dbz-images.dubizzle.com/businesses/logos/2025/01/22/976555a37fac4de98479c73ec420be78-.jpg?impolicy=lpc",
+ "cover_photo": "https://dbz-images.dubizzle.com/businesses/cover_photos/2025/01/29/37cfa152ad68482a81640a1eae49ec08-.jpg?impolicy=dpc",
+ "address": {
+  "emirate": "dubai",
+  "neighborhood": {
+   "name": {
+    "ar": "القوز الصناعية",
+    "en": "Al Quoz Industrial Area"
+   },
+   "uuid": "a2ece11e-88e9-4149-8246-9a1ebf674ab2",
+   "coordinates": {
+    "lat": 25.135597913631216,
+    "lng": 55.22922983412235
+   }
+  },
+  "street_address": "Sharmax Motorcycles Dubai branch"
+ },
+ "socials": {
+  "website": "https://sharmax.ae"
+ },
+ "owner": {
+  "id": "e0d91890-5d45-417d-a18e-205933f82b16",
+  "name": "SHARMAX MOTORCYCLES TRADING L.L.C",
+  "profile_image": "https://dbz-images.dubizzle.com/images/2023/11/13/8401a0e9f17a47e79b23b2df73e38c52-.jpg?impolicy=up"
+ },
+ "mobile_number": null,
+ "is_storefront_active": true
+}

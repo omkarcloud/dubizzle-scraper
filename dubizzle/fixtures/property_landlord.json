@@ -1,0 +1,503 @@
+{
+ "absolute_url": {
+  "ar": "https://dubai.dubizzle.com/ar/property-for-rent/residential/apartmentflat/2025/8/26/luxury-1bhk-in-akasya-north-family-only-2-313276/",
+  "en": "https://dubai.dubizzle.com/property-for-rent/residential/apartmentflat/2025/8/26/luxury-1bhk-in-akasya-north-family-only-2-313276/"
+ },
+ "ad_ops": {
+  "ad_unit": "property-for-rent residential apartmentflat",
+  "agency": "United Arab Agencies",
+  "agent_id": 3349,
+  "bedrooms": 1,
+  "beds": 1,
+  "developer": null,
+  "emirate": "dubai",
+  "image_url": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/fb6f0aa480b34689bc834f62f6337cd8-.jpg?impolicy=dpv",
+  "lang": "en",
+  "language": "en",
+  "lister_id": null,
+  "loc": "UAE,Dubai,International City Phase 2 (Warsan 4),Akasya",
+  "page_type": "dpv",
+  "place_id": "3,199,62218,70784",
+  "price_aed": 52000.0,
+  "price_band_aed": "30K-60K",
+  "site": "dubai",
+  "site_cat_1": "property-for-rent",
+  "site_cat_2": "residential",
+  "site_cat_3": "apartmentflat"
+ },
+ "agency": {
+  "address": {
+   "ar": "دبي",
+   "en": "Dubai"
+  },
+  "adm_licence_no": "",
+  "dbz_id": 3349,
+  "ded_licence_no": "204333",
+  "email": "leasing1@uaa.ae",
+  "exclude_prypco": false,
+  "is_short_term_migrated_to_profolio": null,
+  "logo": "https://dbz-images.dubizzle.com/profiles/property_agency/United_Arab_Agencies_small_logo.jpg?impolicy=agency",
+  "name": "United Arab Agencies",
+  "rera_registration_no": "",
+  "short_term_licence_no": "",
+  "slug": "united-arab-agencies-3349"
+ },
+ "agent_name": "Yousaf",
+ "agent_profile": null,
+ "amenities": [
+  {
+   "id": 656,
+   "name": {
+    "ar": "تدفئة وتكييف مركزي",
+    "en": "Central A/C & Heating"
+   }
+  },
+  {
+   "id": 657,
+   "name": {
+    "ar": "شرفة",
+    "en": "Balcony"
+   }
+  },
+  {
+   "id": 672,
+   "name": {
+    "ar": "حديقة خاصة",
+    "en": "Private Garden"
+   }
+  },
+  {
+   "id": 658,
+   "name": {
+    "ar": "نادي رياضي خاص",
+    "en": "Private Gym"
+   }
+  },
+  {
+   "id": 660,
+   "name": {
+    "ar": "حمام سباحة  مشترك",
+    "en": "Shared Pool"
+   }
+  },
+  {
+   "id": 661,
+   "name": {
+    "ar": "نادي صحي مشترك",
+    "en": "Shared Spa"
+   }
+  },
+  {
+   "id": 675,
+   "name": {
+    "ar": "أمن",
+    "en": "Security"
+   }
+  },
+  {
+   "id": 678,
+   "name": {
+    "ar": "إطلالة على مياه",
+    "en": "View of Water"
+   }
+  },
+  {
+   "id": 666,
+   "name": {
+    "ar": "مسموح بالحيوانات الأليفة",
+    "en": "Pets Allowed"
+   }
+  },
+  {
+   "id": 8407,
+   "name": {
+    "ar": "خدمات المصاعد",
+    "en": "Service Elevators"
+   }
+  },
+  {
+   "id": 8415,
+   "name": {
+    "ar": "منطقة لعب للأطفال",
+    "en": "Kids Play Area"
+   }
+  },
+  {
+   "id": 8419,
+   "name": {
+    "ar": "خدمات صيانة",
+    "en": "Maintenance Staff"
+   }
+  },
+  {
+   "id": 8420,
+   "name": {
+    "ar": "نظام كاميرات مراقبة",
+    "en": "CCTV Security"
+   }
+  },
+  {
+   "id": 8424,
+   "name": {
+    "ar": "تسهيلات لأصحاب الهمم",
+    "en": "Facilities for Disabled"
+   }
+  },
+  {
+   "id": 8425,
+   "name": {
+    "ar": "مناطق تخزين",
+    "en": "Storage Areas"
+   }
+  },
+  {
+   "id": 8426,
+   "name": {
+    "ar": "خدمات تنظيف",
+    "en": "Cleaning Services"
+   }
+  },
+  {
+   "id": 8428,
+   "name": {
+    "ar": "ردهة استقبال",
+    "en": "Lobby in Building"
+   }
+  },
+  {
+   "id": 8429,
+   "name": {
+    "ar": "مكبّ نفايات",
+    "en": "Waste Disposal"
+   }
+  }
+ ],
+ "badges": [],
+ "bathrooms": 2,
+ "bedrooms": 1,
+ "breadcrumbs": [
+  {
+   "": "https://dubai.dubizzle.com/"
+  },
+  {
+   "Apartments for rent in دبي": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/"
+  },
+  {
+   "International City Phase 2 (Warsan 4)": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/in/international-city-phase-2-warsan-4/62218/"
+  },
+  {
+   "Akasya": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/in/akasya/70784/"
+  },
+  {
+   "Akasya North": "https://dubai.dubizzle.com/zh-TW,zh;q=0.9,en-US;q=0.8,en;q=0.7/property-for-rent/residential/apartmentflat/in/akasya/70784/at/akasya-north/70785/"
+  },
+  {
+   "8737-rBaEPu": ""
+  }
+ ],
+ "building": {
+  "id": 70785,
+  "name": {
+   "ar": "أكاسيا شمال",
+   "en": "Akasya North"
+  }
+ },
+ "categories": [
+  {
+   "id": 24,
+   "name": {
+    "ar": "شقة للإيجار",
+    "en": "Apartment"
+   },
+   "slug": "apartmentflat"
+  },
+  {
+   "id": 1743,
+   "name": {
+    "ar": "وحدات سكنية للإيجار",
+    "en": "Residential"
+   },
+   "slug": "residential"
+  },
+  {
+   "id": 3,
+   "name": {
+    "ar": "عقار للإيجار",
+    "en": "Property for Rent"
+   },
+   "slug": "property-for-rent"
+  }
+ ],
+ "category_id": 24,
+ "chat_enabled": false,
+ "completion_status": null,
+ "coordinates": {
+  "lat": 25.14799023319,
+  "lng": 55.387352188871
+ },
+ "country_site_id": 4,
+ "description": {
+  "ar": "✨ <strong>المميزات الرئيسية</strong><br><ul><li>غرفة نوم واحدة | حمام واحد | صالة معيشة واسعة</li><li>مطبخ عصري مجهز بالكامل بأجهزة عالية الجودة</li><li>سكن للعائلات فقط – بيئة هادئة وآمنة</li><li>تصميم داخلي مشرق وجيد التهوية مع تشطيبات فاخرة</li><li>موقف سيارات مخصص</li><li>أمن على مدار الساعة مع كاميرات مراقبة</li></ul>💎 <strong>مرافق فاخرة</strong><br><ul><li>مسبح بدرجة حرارة متحكم بها</li><li>صالة رياضية حديثة ومتطورة</li><li>غرفة ساونا للاسترخاء</li><li>منطقة ألعاب آمنة وممتعة للأطفال</li><li>حديقة منسقة بشكل جميل وجلسات مجتمعية</li></ul>📍 <strong>موقع متميز – أكاسيا ساوث</strong><br>سواء كنتم تبدأون فصلاً جديداً من حياتكم أو تبحثون عن مساحة راقية لعائلتكم، تقدم لكم هذه الشقة المكونة من غرفة وصالة في أكاسيا ساوث مزيجاً مثالياً من الراحة والفخامة وسهولة الوصول.<br>📞 <strong>تواصلوا معنا اليوم لحجز موعد المعاينة، واجعلوها منزلكم القادم!</strong><br>",
+  "en": "✨ <strong>Key Features</strong><br><ul><li>1 Bedroom | 1 Bathroom | Spacious Living Area</li><li>Modern, Fully Equipped Kitchen with Quality Appliances</li><li>Family-Only Residence – Peaceful & Secure Environment</li><li>Bright, Airy Interiors with Premium Finishes</li><li>Reserved Parking Space</li><li>24/7 Security with CCTV Surveillance</li></ul>💎 <strong>Luxury Amenities</strong><br><ul><li>Temperature-Controlled <strong>Swimming Pool</strong></li><li>State-of-the-Art <strong>Fitness Gym</strong></li><li>Inviting <strong>Sauna Room</strong> for Relaxation</li><li>Safe and Fun <strong>Children’s Play Area</strong></li><li>Beautifully Landscaped Garden & Community Seating Spaces</li></ul>📍 <strong>Prime Location – Akasya South</strong><br><br>Whether you're starting a new chapter or seeking a refined space for your family, this <strong>1BHK apartment</strong> in Akasya South offers a perfect blend of <strong>comfort, class, and convenience</strong>.<br>📞 <strong>Contact us today</strong> to book a viewing and make this your next home!<br>"
+ },
+ "dubailand_listing_validation_url": null,
+ "email": "leasing1@uaa.ae",
+ "encoded_object_id": "aXRlbTo0OjI6MjQ6MjY0NTQ1OTY=",
+ "external_id": 11383555,
+ "featured_listing": false,
+ "feed_id": null,
+ "has_dld_history": false,
+ "has_email": true,
+ "has_project_whatsapp": false,
+ "has_sms_number": true,
+ "has_whatsapp_number": true,
+ "is_cfm741205": false,
+ "is_duplicated": false,
+ "is_premium_ad": true,
+ "is_price_hidden": false,
+ "is_tern_eligible": false,
+ "is_verified": true,
+ "leads": {},
+ "listed_by": {
+  "id": "LA",
+  "name": {
+   "ar": "المالك",
+   "en": "Landlord"
+  }
+ },
+ "listing_id": 26454596,
+ "location_path": [
+  {
+   "id": 3,
+   "name": {
+    "ar": "الإمارات",
+    "en": "UAE"
+   }
+  },
+  {
+   "id": 199,
+   "name": {
+    "ar": "دبي",
+    "en": "Dubai"
+   }
+  },
+  {
+   "id": 62218,
+   "name": {
+    "ar": "المدينة العالمية المرحلة 2 (ورسان 4)",
+    "en": "International City Phase 2 (Warsan 4)"
+   }
+  },
+  {
+   "id": 70784,
+   "name": {
+    "ar": "أكاسيا",
+    "en": "Akasya"
+   }
+  }
+ ],
+ "mortgage_calculator": null,
+ "mortgage_calculator_url": null,
+ "name": {
+  "ar": "شقة غرفة وصالة واسعة | حمّامان | أجهزة مطبخ | للعائلات فقط | بدون عمولة | منطقة ألعاب للأطفال | صالة رياضية | مسبح",
+  "en": "Two Washrooms | Kitchen Appliances | Family Only | No Commission| Kids play area, Gym, pool+ | Specious 1bhk Apartment"
+ },
+ "new_project_info": null,
+ "offplan_project_info": null,
+ "payment_frequency": {
+  "ar": "سنويا",
+  "en": "Yearly"
+ },
+ "phone_number": "+971508530082",
+ "photos": [
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/fb6f0aa480b34689bc834f62f6337cd8-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/fb6f0aa480b34689bc834f62f6337cd8-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/71996810c9264bad9a887e96ba3a8bd8-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/71996810c9264bad9a887e96ba3a8bd8-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/9041ac8d32f14ce5a029d87817282cde-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/9041ac8d32f14ce5a029d87817282cde-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/90df8a9da0ef446e83cea31e782f6512-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/90df8a9da0ef446e83cea31e782f6512-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/50b146dd9fec44ffa221e19948c6b966-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/50b146dd9fec44ffa221e19948c6b966-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/8f5c3ca270404bef922b2c96c58040e8-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/8f5c3ca270404bef922b2c96c58040e8-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/a8e8c9cab8e64fa29b48ebeb762e6c51-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/a8e8c9cab8e64fa29b48ebeb762e6c51-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/bf447321536a4a0d9438174634feada5-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/bf447321536a4a0d9438174634feada5-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/0719d4c0874a493baee0714a194d0192-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/0719d4c0874a493baee0714a194d0192-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/7b6a27747b9840e89b8d92e73150b059-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/7b6a27747b9840e89b8d92e73150b059-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/bc711f567b304725b4460d4de361dea5-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/bc711f567b304725b4460d4de361dea5-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/14ce026de55b4a1facb1183136ee0699-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/14ce026de55b4a1facb1183136ee0699-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/b69e406c9d9348e885e50fbc4771521f-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/b69e406c9d9348e885e50fbc4771521f-.jpg?impolicy=carousel"
+  },
+  {
+   "main": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/985813c013e24852a95e06051a5d33c5-.jpg?impolicy=dpv",
+   "micro": "https://dbz-images.dubizzle.com/images/2026/03/03/75a81a7a-7f1a-4e54-9433-300157b63a88/985813c013e24852a95e06051a5d33c5-.jpg?impolicy=carousel"
+  }
+ ],
+ "plot_area": null,
+ "posted_by": null,
+ "posted_on": "1745215913",
+ "price": 52000,
+ "price_drop": null,
+ "promoted": false,
+ "property_availability_status": "Unknown",
+ "property_info": [
+  {
+   "id": "property_type",
+   "label": {
+    "ar": "نوع",
+    "en": "Type"
+   },
+   "value": {
+    "ar": "شقة",
+    "en": "Apartment"
+   }
+  },
+  {
+   "id": "purpose",
+   "label": {
+    "ar": "الغرض من البحث",
+    "en": "Purpose"
+   },
+   "value": {
+    "ar": "للإيجار",
+    "en": "Rent"
+   }
+  },
+  {
+   "id": "furnished",
+   "label": {
+    "ar": "مفروشة/ غير مفروشة",
+    "en": "Furnishing"
+   },
+   "value": {
+    "ar": "غير مفروشة",
+    "en": "Unfurnished"
+   }
+  },
+  {
+   "id": "updated_at",
+   "label": {
+    "ar": "محدث",
+    "en": "Updated"
+   },
+   "value": {
+    "ar": "1796463782",
+    "en": "1796463782"
+   }
+  }
+ ],
+ "property_reference": "8737-rBaEPu",
+ "rent_is_paid": {
+  "id": "YR",
+  "name": {
+   "ar": "سنويا",
+   "en": "Yearly"
+  }
+ },
+ "rera_details": [
+  {
+   "id": "property_reference",
+   "label": {
+    "ar": "الرقم المرجعي",
+    "en": "Reference ID"
+   },
+   "value": {
+    "ar": "8737-rBaEPu",
+    "en": "8737-rBaEPu"
+   }
+  }
+ ],
+ "room_type": null,
+ "sale_type": null,
+ "sale_type_2": null,
+ "section_slug": "property-for-rent",
+ "short_url": "https://dubizzle.com/s/DfBnADC",
+ "short_url_v2": "https://www.dubizzle.com/t/BJxkBW",
+ "show_agency_type_badge": {
+  "id": "LA",
+  "name": {
+   "ar": "مُعلَن عنه مباشرة من المالك",
+   "en": "Listed directly by the owner"
+  },
+  "value": true
+ },
+ "site_id": 2,
+ "size": 700,
+ "summary": [
+  {
+   "id": "bedrooms",
+   "label": {
+    "ar": "غرف النوم",
+    "en": "Bedrooms"
+   },
+   "value": {
+    "ar": 1,
+    "en": 1
+   }
+  },
+  {
+   "id": "bathrooms",
+   "label": {
+    "ar": "الحمامات",
+    "en": "Bathrooms"
+   },
+   "value": {
+    "ar": 2,
+    "en": 2
+   }
+  },
+  {
+   "id": "size",
+   "label": {
+    "ar": "حجم",
+    "en": "Size"
+   },
+   "value": {
+    "ar": 700.0,
+    "en": 700.0
+   }
+  }
+ ],
+ "tour_url": "",
+ "unique_key": "item:4:2:24:26454596",
+ "upgrade_url": null,
+ "uuid": "85a761de-9c8a-4a84-8d41-a201db033f70",
+ "verification_state": "checked",
+ "verified_at": null,
+ "video_url": "https://youtube.com/shorts/LvPRQyA-M8I",
+ "zoned_for": null
+}
